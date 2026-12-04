@@ -6,7 +6,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,25 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-04/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-03/</loc>

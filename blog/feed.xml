@@ -6,7 +6,31 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança para blindar sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos ocultos e vulnerabilidades em redes, servidores e rotinas de TI da sua empresa.</description>
+    </item>
+    <item>
+      <title>MFA corporativo: por que apenas senhas fortes não protegem mais sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Senhas complexas caem diante de ataques modernos de phishing e roubo de sessão.</description>
+    </item>
+    <item>
+      <title>VEEAM: Falhas críticas de backup são exploradas ativamente por hackers</title>
+      <link>https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>O Centro Canadense de Segurança Cibernética alertou sobre a exploração ativa de duas falhas críticas no Veeam Service Provider Console (CVE-2026-58072 e…</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-03/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
@@ -302,30 +326,6 @@
       <pubDate>Sat, 14 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Migrar servidores é um desafio crítico para PMEs, que frequentemente adiam a modernização por medo de interrupções e perda de produtividade.</description>
-    </item>
-    <item>
-      <title>IA Segura: Como usar inteligência artificial sem expor dados confidenciais da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-14/ia-segura-como-usar-inteligencia-artificial-sem-expor-dados/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-14/ia-segura-como-usar-inteligencia-artificial-sem-expor-dados/</guid>
-      <pubDate>Sat, 14 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>A integração de IA em processos corporativos pode otimizar tarefas, mas exige cautela para evitar a exposição indevida de dados sensíveis de clientes ou…</description>
-    </item>
-    <item>
-      <title>Vulnerabilidades AMD: Ataques Mior e Skyfall expõem VMs Confidenciais</title>
-      <link>https://techdim.github.io/blog/2026-11-14/vulnerabilidades-amd-ataques-mior-e-skyfall-expoem-vms/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-14/vulnerabilidades-amd-ataques-mior-e-skyfall-expoem-vms/</guid>
-      <pubDate>Sat, 14 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Os ataques Mior e Skyfall permitem que hosts maliciosos leiam e, no caso de Mior, modifiquem dados em Máquinas Virtuais (VMs) protegidas por AMD SEV-SNP.</description>
-    </item>
-    <item>
-      <title>IA na Educação: MEC regulamenta uso, com impacto em plataformas e prazo de 12 meses</title>
-      <link>https://techdim.github.io/blog/2026-11-14/ia-na-educacao-mec-regulamenta-uso-com-impacto/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-14/ia-na-educacao-mec-regulamenta-uso-com-impacto/</guid>
-      <pubDate>Sat, 14 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>O MEC homologou diretrizes para o uso responsável de IA na educação, estabelecendo regras claras para escolas, universidades e empresas de plataformas…</description>
     </item>
   </channel>
 </rss>
