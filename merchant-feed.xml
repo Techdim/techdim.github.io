@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gerado por scripts/gerar_feed_merchant.py a partir de loja.html e site-config.js. Não edite à mão. -->
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Loja TECHDIM</title>
+    <link>https://techdim.github.io/loja.html</link>
+    <description>Equipamentos com segurança aplicada vendidos pela TECHDIM</description>
+  </channel>
+</rss>
