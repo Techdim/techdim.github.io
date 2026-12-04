@@ -48,6 +48,9 @@
   <meta property="og:description" content="Segurança da informação, hardening Linux, Google Cloud e IA local para empresas. Diagnóstico de rede grátis e plantão 24/7. Campinas-SP e todo o Brasil." />
   <meta property="og:image" content="https://techdim.github.io/assets/techdim-preview.jpg" />
   <meta property="og:image:secure_url" content="https://techdim.github.io/assets/techdim-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TECHDIM — Cibersegurança Defensiva e Infraestrutura de TI para Empresas" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="TECHDIM" />
   <meta property="og:see_also" content="https://github.com/Techdimbr" />
@@ -59,6 +62,10 @@
   <meta property="twitter:title" content="Cibersegurança e TI para Empresas em Campinas | TECHDIM" />
   <meta property="twitter:description" content="Segurança da informação, hardening Linux, Google Cloud e IA local para empresas. Diagnóstico de rede grátis e plantão 24/7. Campinas-SP e todo o Brasil." />
   <meta property="twitter:image" content="https://techdim.github.io/assets/techdim-preview.jpg" />
+  <meta property="twitter:image:alt" content="TECHDIM — Cibersegurança Defensiva e Infraestrutura de TI" />
+
+  <!-- Preload LCP Hero Image -->
+  <link rel="preload" as="image" href="assets/techdim-official-cube-logo.webp" fetchpriority="high" />
 
   <!-- Favicon & PWA Icons -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -66,11 +73,11 @@
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#030712" />
 
-  <!-- Google Fonts Preconnect & Stylesheet -->
+  <!-- Google Fonts Preconnect & Stylesheet (2 families: Space Grotesk + Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" /></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" /></noscript>
 
   <!-- Site Stylesheets -->
   <link rel="stylesheet" href="styles.css" />
@@ -530,7 +537,6 @@
         <a href="https://wa.me/5519996153276?text=Ol%C3%A1%2C%20gostaria%20de%20um%20diagn%C3%B3stico%20t%C3%A9cnico%20da%20TECHDIM!" 
            class="btn-header-wa" target="_blank" rel="noopener noreferrer" 
            title="Plantão WhatsApp Comercial">
-          <span class="live-pulse-dot" aria-hidden="true"></span>
           <svg class="wa-ico" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg>
           <span class="wa-label wa-label-full">WhatsApp (19) 99615-3276</span>
           <span class="wa-label wa-label-short">WhatsApp</span>
@@ -544,120 +550,49 @@
 
   <main id="main-content">
     <!-- ==========================================================================
-         Hero Section
+         Hero Section (Centered Monumental Headline + Wide Interactive Stage)
          ========================================================================== -->
     <section class="hero-section">
-      <div class="container hero-grid">
-        <!-- Hero Text Column -->
+      <div class="container hero-stage-layout">
         <div class="hero-content-col">
-          <div class="hero-announcement">
-            <span class="status-pill">ONLINE</span>
-            <span class="announcement-text font-mono">SOBERANIA COMPUTACIONAL // GCP & LINUX</span>
-          </div>
-
-          <h1 class="hero-heading">
-            CIBERSEGURANÇA DEFENSIVA & <span class="gradient-text-cyber">INFRAESTRUTURA DE TI PARA EMPRESAS</span>
-          </h1>
+          <h1 class="hero-heading">Cibersegurança defensiva e infraestrutura de TI para empresas</h1>
 
           <p class="hero-lead">
-            Transmutando entropia em ordem na infraestrutura de operações críticas. A <strong>TECHDIM</strong> projeta arquiteturas resilientes em Google Cloud, executa hardening avançado de kernel Linux Debian 13 e implanta IA corporativa com zero vazamento de dados.
+            Arquitetura resiliente em Google Cloud, hardening de kernel Linux Debian 13 e IA corporativa offline com zero vazamento de dados.
           </p>
 
           <div class="hero-actions">
             <a href="https://wa.me/5519996153276?text=Ol%C3%A1%20TECHDIM%2C%20gostaria%20de%20agendar%20um%20diagn%C3%B3stico%20t%C3%A9cnico%20com%20o%20arquiteto%20s%C3%AAnior." 
                class="btn-cta-whatsapp" target="_blank" rel="noopener noreferrer">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.974.545 1.785.835 2.791.835 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.768-5.768-5.768zm7.391 5.766c-.001 4.077-3.314 7.39-7.391 7.39-1.282 0-2.484-.336-3.535-.921l-4.524 1.187 1.21-4.407c-.675-1.109-1.066-2.408-1.066-3.799.001-4.077 3.314-7.39 7.391-7.39 4.077 0 7.39 3.313 7.39 7.39z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.974.545 1.785.835 2.791.835 3.181 0 5.767-2.586 5.768-5.766 0-3.18-2.586-5.768-5.768-5.768zm7.391 5.766c-.001 4.077-3.314 7.39-7.391 7.39-1.282 0-2.484-.336-3.535-.921l-4.524 1.187 1.21-4.407c-.675-1.109-1.066-2.408-1.066-3.799.001-4.077 3.314-7.39 7.391-7.39 4.077 0 7.39 3.313 7.39 7.39z"/></svg>
               <span>Falar no WhatsApp<span class="cta-num"> (19) 99615-3276</span></span>
             </a>
-
-            <a href="#scanner" class="btn-cta-scanner">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              <span>Executar ThreatScanner</span>
-            </a>
-          </div>
-
-          <!-- Trust & Credentials Bar -->
-          <div class="hero-credentials">
-            <div class="cred-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-              <span>Campinas — SP · Atendimento Nacional</span>
-            </div>
-            <div class="cred-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              <span>Google Cloud Partner Registered</span>
-            </div>
-            <div class="cred-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              <span>ISO/IEC 27001 & LGPD Accredited</span>
-            </div>
           </div>
         </div>
 
-        <!-- Video & Visual Showcase -->
+        <!-- Wide Interactive Stage -->
         <div class="hero-visual-col">
           <div class="video-showcase-box">
             <div class="video-frame-head">
-              <div class="window-dots">
-                <span class="dot dot-r"></span>
-                <span class="dot dot-y"></span>
-                <span class="dot dot-g"></span>
+              <span class="frame-label" id="showcaseLabel">Apresentação visual TECHDIM</span>
+              <div class="segmented-tabs" role="tablist" aria-label="Modo de visualização">
+                <button class="tab-btn active" id="tabLogoShowcase" role="tab" aria-selected="true">Logotipo 3D</button>
+                <button class="tab-btn" id="tabVideoLocal" role="tab" aria-selected="false">Vídeo animado</button>
+                <button class="tab-btn" id="tabVideoYoutube" role="tab" aria-selected="false">YouTube</button>
               </div>
-              <span class="frame-label" id="showcaseLabel">TECHDIM_OFFICIAL_CUBE_3D // CORE</span>
             </div>
 
             <div class="video-viewport" id="videoViewport">
               <!-- Default state: Official 3D Cube Logo Showcase -->
               <div class="cube-showcase-container">
                 <img src="assets/techdim-official-cube-logo.webp" width="800" height="800" alt="Logotipo Oficial TECHDIM INOVA 3D" class="cube-showcase-img" id="cubeShowcaseImg" fetchpriority="high" decoding="async" />
-                <div class="cube-hologram-glow"></div>
-                <div class="cube-status-pill">
-                  <span class="live-pulse-dot"></span>
-                  <span>LOGO OFICIAL // TECHDIM INOVA 2026</span>
-                </div>
                 <button class="cube-play-overlay-btn" id="btnSwitchToVideo">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                  <span>Assistir Vídeo Animado</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  <span>Assistir vídeo animado</span>
                 </button>
               </div>
             </div>
-
-            <div class="video-mode-tabs">
-              <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
-                <button class="tab-btn active" id="tabLogoShowcase">Logotipo 3D</button>
-                <button class="tab-btn" id="tabVideoLocal">Vídeo Animado</button>
-                <button class="tab-btn" id="tabVideoYoutube">YouTube</button>
-              </div>
-              <span style="color: var(--cyan-neon);" class="font-mono">SISTEMA ATIVO // 2026</span>
-            </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         Metrics Counter Ribbon
-         ========================================================================== -->
-    <section class="stats-ribbon">
-      <div class="container stats-grid">
-        <div class="stat-item">
-          <div class="stat-val">99.98%</div>
-          <div class="stat-title">Disponibilidade e Uptime</div>
-          <div class="stat-sub">SLA em ecossistemas de missão crítica</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">+100k</div>
-          <div class="stat-title">Horas Economizadas</div>
-          <div class="stat-sub">Em rotinas automatizadas e seguras</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">0</div>
-          <div class="stat-title">Incidentes Críticos</div>
-          <div class="stat-sub">Em servidores com hardening Debian 13</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">15 min</div>
-          <div class="stat-title">Plantão Tático SLA</div>
-          <div class="stat-sub">Resposta emergencial 24/7 para clientes B2B</div>
         </div>
       </div>
     </section>
@@ -668,7 +603,6 @@
     <section class="scanner-section" id="scanner">
       <div class="container">
         <div class="section-head">
-          <span class="badge-tag">DIAGNÓSTICO EM TEMPO REAL</span>
           <h2>THREATSCANNER KETHER_1 // <span class="gradient-text-cyber">DIAGNÓSTICO DE REDE GRÁTIS</span></h2>
           <p>
             Diagnóstico de rede e privacidade direto no seu navegador: IP público e privado, servidor DNS, vazamento WebRTC, impressão digital do dispositivo, criptografia da conexão e teste rápido de velocidade.
@@ -762,12 +696,12 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <dl class="diag-list">
-                <div class="diag-row" data-k="ipv4"><dt>IPv4 público</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="ipv6"><dt>IPv6 público</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="isp"><dt>Provedor (ASN)</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="geo"><dt>Localização aproximada</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="colo"><dt>Borda Cloudflare</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="nettype"><dt>Tipo de rede</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="ipv4"><dt>IPv4 público</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="ipv6"><dt>IPv6 público</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="isp"><dt>Provedor (ASN)</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="geo"><dt>Localização aproximada</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="colo"><dt>Borda Cloudflare</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="nettype"><dt>Tipo de rede</dt><dd>-</dd></div>
               </dl>
             </article>
 
@@ -778,11 +712,11 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <dl class="diag-list">
-                <div class="diag-row" data-k="dnsip"><dt>IP do resolvedor</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="dnsorg"><dt>Operador do DNS</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="dnskind"><dt>Classificação</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="dnsecs"><dt>EDNS Client Subnet</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="dnsleak"><dt>Coerência DNS × IP</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="dnsip"><dt>IP do resolvedor</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="dnsorg"><dt>Operador do DNS</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="dnskind"><dt>Classificação</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="dnsecs"><dt>EDNS Client Subnet</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="dnsleak"><dt>Coerência DNS × IP</dt><dd>-</dd></div>
               </dl>
             </article>
 
@@ -793,12 +727,12 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <dl class="diag-list">
-                <div class="diag-row" data-k="pageproto"><dt>Este site</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="tls"><dt>Versão TLS</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="http"><dt>Protocolo HTTP</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="kex"><dt>Troca de chaves</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="ech"><dt>SNI cifrado (ECH)</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="warp"><dt>WARP / Zero Trust</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="pageproto"><dt>Este site</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="tls"><dt>Versão TLS</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="http"><dt>Protocolo HTTP</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="kex"><dt>Troca de chaves</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="ech"><dt>SNI cifrado (ECH)</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="warp"><dt>WARP / Zero Trust</dt><dd>-</dd></div>
               </dl>
             </article>
 
@@ -809,10 +743,10 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <dl class="diag-list">
-                <div class="diag-row" data-k="rtcsup"><dt>WebRTC no navegador</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="rtclocal"><dt>IP privado (rede local)</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="rtcpublic"><dt>IP público via STUN</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="rtcleak"><dt>Resultado</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="rtcsup"><dt>WebRTC no navegador</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="rtclocal"><dt>IP privado (rede local)</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="rtcpublic"><dt>IP público via STUN</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="rtcleak"><dt>Resultado</dt><dd>-</dd></div>
               </dl>
             </article>
 
@@ -823,13 +757,13 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <dl class="diag-list">
-                <div class="diag-row" data-k="fpid"><dt>ID de fingerprint</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="browser"><dt>Navegador &amp; sistema</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="screen"><dt>Tela</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="hw"><dt>CPU &amp; memória</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="gpu"><dt>GPU (WebGL)</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="locale"><dt>Fuso &amp; idioma</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="fpprot"><dt>Proteção anti-rastreio</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="fpid"><dt>ID de fingerprint</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="browser"><dt>Navegador &amp; sistema</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="screen"><dt>Tela</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="hw"><dt>CPU &amp; memória</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="gpu"><dt>GPU (WebGL)</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="locale"><dt>Fuso &amp; idioma</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="fpprot"><dt>Proteção anti-rastreio</dt><dd>-</dd></div>
               </dl>
             </article>
 
@@ -840,14 +774,14 @@
                 <span class="diag-pill">aguardando</span>
               </header>
               <div class="speed-meters">
-                <div class="speed-meter"><span class="speed-val" id="speedDown">—</span><span class="speed-unit">Mbps download</span></div>
-                <div class="speed-meter"><span class="speed-val" id="speedUp">—</span><span class="speed-unit">Mbps upload</span></div>
+                <div class="speed-meter"><span class="speed-val" id="speedDown">-</span><span class="speed-unit">Mbps download</span></div>
+                <div class="speed-meter"><span class="speed-val" id="speedUp">-</span><span class="speed-unit">Mbps upload</span></div>
               </div>
               <dl class="diag-list">
-                <div class="diag-row" data-k="latency"><dt>Latência</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="jitter"><dt>Jitter</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="quality"><dt>Qualidade</dt><dd>—</dd></div>
-                <div class="diag-row" data-k="datause"><dt>Dados usados</dt><dd>—</dd></div>
+                <div class="diag-row" data-k="latency"><dt>Latência</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="jitter"><dt>Jitter</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="quality"><dt>Qualidade</dt><dd>-</dd></div>
+                <div class="diag-row" data-k="datause"><dt>Dados usados</dt><dd>-</dd></div>
               </dl>
               <button class="btn-speed-only" id="btnSpeedOnly" type="button">Testar só a velocidade (usa de 5 a 40 MB)</button>
             </article>
@@ -883,7 +817,6 @@
     <section class="services-section" id="solucoes">
       <div class="container">
         <div class="section-head">
-          <span class="badge-tag">VETORES DE ATUAÇÃO TÁTICA</span>
           <h2>CATÁLOGO DE ENGENHARIA <span class="gradient-text-cyber">& CIBERSEGURANÇA</span></h2>
           <p>
             A <strong>TECHDIM INOVA SIMPLES (I.S.) - ME</strong> atua em seis frentes de engenharia de elite para blindar operações contra interrupções, ataques cibernéticos e perdas de dados.
@@ -900,11 +833,6 @@
             <p class="service-body">
               Contenção imediata de vazamentos de dados sob LGPD, neutralização de ransomware em andamento, auditoria forense digital e defesa em profundidade.
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">Anti-Ransomware</span>
-              <span class="tag-badge">Perícia Forense</span>
-              <span class="tag-badge">SLA 15 Minutos</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="cyberops">
                 <span>Ver Especificação Técnica →</span>
@@ -921,11 +849,6 @@
             <p class="service-body">
               Arquitetura de microsserviços em Cloud Run e GKE, automação via Terraform (IaC) e redução comprovada de custos computacionais em até 40%.
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">GCP Cloud Run</span>
-              <span class="tag-badge">Zero-Cost Standby</span>
-              <span class="tag-badge">Terraform IaC</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="cloudgcp">
                 <span>Ver Especificação Técnica →</span>
@@ -942,11 +865,6 @@
             <p class="service-body">
               Blindagem de baixo nível em Linux. Ajustes rigorosos de sysctl, isolamento estrito de processos com AppArmor, supressão de telemetrias e IAM.
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">Linux Debian 13</span>
-              <span class="tag-badge">sysctl Hardening</span>
-              <span class="tag-badge">AppArmor</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="hardening">
                 <span>Ver Especificação Técnica →</span>
@@ -963,11 +881,6 @@
             <p class="service-body">
               Implantação de modelos de linguagem (LLaMA 3, DeepSeek, Mistral) operando 100% desconectados da internet (Air-Gapped) para análise confidencial sem vazamentos.
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">Modelos 100% Offline</span>
-              <span class="tag-badge">Air-Gapped</span>
-              <span class="tag-badge">RAG Confidencial</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="ialocal">
                 <span>Ver Especificação Técnica →</span>
@@ -984,11 +897,6 @@
             <p class="service-body">
               Pipelines de ingestão e processamento de dados analíticos em BigQuery e Firestore. Data lakes imutáveis com conformidade e criptografia ponta a ponta.
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">BigQuery</span>
-              <span class="tag-badge">Data Lake Imutável</span>
-              <span class="tag-badge">LGPD Compliant</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="dados">
                 <span>Ver Especificação Técnica →</span>
@@ -1005,11 +913,6 @@
             <p class="service-body">
               Pronto-socorro técnico imediato para paradas críticas de servidores, ataques DDoS, falhas em banco de dados ou recuperação de desastres (Disaster Recovery).
             </p>
-            <div class="service-tags">
-              <span class="tag-badge">Plantão 24/7</span>
-              <span class="tag-badge">Atendimento em 15 min</span>
-              <span class="tag-badge">Disaster Recovery</span>
-            </div>
             <div class="service-foot">
               <button class="btn-open-service" data-service="suporte">
                 <span>Ver Especificação Técnica →</span>
@@ -1026,7 +929,6 @@
     <section class="portfolio-section" id="produtos" aria-labelledby="portfolio-heading">
       <div class="container">
         <div class="section-head text-center">
-          <span class="badge-tag">PADRÃO OPEN-CORE // GOOGLE IA</span>
           <h2 id="portfolio-heading">PRODUTOS & ENGENHARIA SOBERANA // <span class="gradient-text-cyber">VITRINE TÉCNICA</span></h2>
           <p>
             Soluções corporativas de alta disponibilidade desenvolvidas sob a Doutrina Kether_1. Arquitetura atômica em 7 diretórios canônicos, 
@@ -1039,7 +941,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/01_techdim_debian_hardening_framework.webp" width="800" height="446" alt="Techdim Debian Hardening Framework" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">IaC & Blue Team</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Techdim Debian Hardening Framework</h3>
@@ -1064,7 +965,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/02_gcp_sovereign_landing_zone.webp" width="800" height="446" alt="GCP Sovereign Landing Zone" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Nuvem Soberana GCP</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">GCP Sovereign Landing Zone</h3>
@@ -1089,7 +989,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/03_driverscan_workspace_audit_cli.webp" width="800" height="446" alt="DriverScan Workspace Audit CLI" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Governança Workspace</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">DriverScan Workspace Audit CLI</h3>
@@ -1114,7 +1013,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/04_local_network_privacy_guard.webp" width="800" height="446" alt="Local Network Privacy Guard" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Privacidade Operacional</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Local Network Privacy Guard</h3>
@@ -1139,7 +1037,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/05_enterprise_sovereign_rag_gcp.webp" width="800" height="446" alt="Enterprise Sovereign RAG GCP" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">IA Soberana Corporativa</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Enterprise Sovereign RAG GCP</h3>
@@ -1164,7 +1061,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/06_unifi_enterprise_ops_toolkit.webp" width="800" height="446" alt="UniFi Enterprise Ops Toolkit" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Automação de Redes</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">UniFi Enterprise Ops Toolkit</h3>
@@ -1189,7 +1085,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/07_lgpd_pii_scanner_toolkit.webp" width="800" height="446" alt="LGPD PII Scanner Toolkit" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Conformidade Regulatória</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">LGPD PII Scanner Toolkit</h3>
@@ -1214,7 +1109,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/08_linux_ir_triage_collector.webp" width="800" height="446" alt="Linux Incident Response Triage Collector" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Forense Blue Team</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Linux IR Triage Collector</h3>
@@ -1239,7 +1133,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/09_active_directory_linux_integrator.webp" width="800" height="446" alt="Active Directory Linux Integrator" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Identidade Híbrida</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Active Directory Linux Integrator</h3>
@@ -1264,7 +1157,6 @@
           <article class="portfolio-card">
             <div class="portfolio-img-wrapper">
               <img src="assets/portfolio/10_techdim_architecture_decision_records.webp" width="800" height="446" alt="Techdim Architecture Decision Records" class="portfolio-img" loading="lazy" />
-              <span class="portfolio-category-badge">Governança Técnica</span>
             </div>
             <div class="portfolio-body">
               <h3 class="portfolio-title">Techdim Architecture Decision Records</h3>
@@ -1312,7 +1204,6 @@
     <section class="multiagent-section" id="multiagentes">
       <div class="container">
         <div class="section-head">
-          <span class="badge-tag">CONCORRÊNCIA EM TEMPO REAL</span>
           <h2>SISTEMA MULTIAGENTES DE IA // <span class="gradient-text-cyber">TECHDIM PARALLEL ENGINE</span></h2>
           <p>
             Quatro agentes autônomos de IA especializados operando simultaneamente em paralelo para auditar infraestrutura, caçar credenciais expostas, testar pipelines e garantir conformidade contínua.
@@ -1393,7 +1284,6 @@
     <section class="roi-section" id="roi">
       <div class="container">
         <div class="section-head">
-          <span class="badge-tag">SIMULADOR FINANCEIRO DE RISCO</span>
           <h2>CALCULADORA DE PREVENÇÃO <span class="gradient-text-cyber">DE DOWNTIME</span></h2>
           <p>
             Descubra o custo real da instabilidade em sua operação. Sistemas fora do ar não custam apenas vendas diretas: custam horas paradas de equipe e danos severos à reputação da marca.
@@ -1449,7 +1339,6 @@
           <div class="about-layout">
             <!-- Bio & Company Profile -->
             <div class="about-bio">
-              <span class="badge-tag">AUTORIDADE & CREDIBILIDADE</span>
               <h3>TRANSMUTANDO ENTROPIA <span class="gradient-text-cyber">EM ORDEM TÉCNICA</span></h3>
               <p>
                 A <strong>TECHDIM INOVA SIMPLES (I.S.) - ME</strong> (CNPJ: <code>61.933.926/0001-24</code>) é uma empresa de engenharia de software e consultoria tática de cibersegurança sediada em Campinas, São Paulo, com capacidade operacional e clientes em todo o território nacional.
@@ -1476,7 +1365,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
                 <div>
                   <div class="cert-name">IT Governance & LGPD Foundation</div>
-                  <div class="cert-auth">ITCERTS Toronto — Governança e Privacidade de Dados</div>
+                  <div class="cert-auth">ITCERTS Toronto · Governança e Privacidade de Dados</div>
                 </div>
               </div>
 
@@ -1518,7 +1407,6 @@
     <section class="faq-section" id="faq">
       <div class="container">
         <div class="section-head">
-          <span class="badge-tag">ESCLARECIMENTOS COMERCIAIS</span>
           <h2>PERGUNTAS <span class="gradient-text-cyber">FREQUENTES (FAQ)</span></h2>
           <p>
             Entenda como funciona a contratação dos serviços da TECHDIM, prazos de execução, acordos de confidencialidade e cobertura geográfica.
@@ -1659,7 +1547,6 @@
           <div class="contact-grid">
             <!-- Direct Channels Column -->
             <div>
-              <span class="badge-tag">ATENDIMENTO IMEDIATO B2B</span>
               <h2 class="font-display" style="font-size: 2.2rem; margin: 0.8rem 0 1rem;">
                 FALE COM O <span class="gradient-text-cyber">CORPO TÉCNICO</span>
               </h2>
@@ -1709,7 +1596,7 @@
                   </div>
                   <div class="channel-data">
                     <span class="channel-sub">Sede Operacional</span>
-                    <span class="channel-main">Campinas — SP, Brasil</span>
+                    <span class="channel-main">Campinas · SP, Brasil</span>
                   </div>
                 </div>
               </div>
@@ -1793,7 +1680,7 @@
           Consultoria especializada em Cibersegurança Defensiva, Hardening de Kernel Linux Debian 13 e Arquitetura Serverless em Google Cloud Platform.
         </p>
         <p class="font-mono text-dark" style="font-size: 0.78rem; margin-top: 0.5rem;">
-          CNPJ: 61.933.926/0001-24 · Campinas — SP
+          CNPJ: 61.933.926/0001-24 · Campinas · SP
         </p>
         <ul class="social-links" aria-label="Redes sociais da TECHDIM">
           <li><a href="https://www.instagram.com/techdimbr/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da TECHDIM" title="Instagram">
@@ -1847,7 +1734,7 @@
           <li><a href="https://wa.me/5519996153276" target="_blank" rel="noopener noreferrer">WhatsApp: (19) 99615-3276</a></li>
           <li><a href="tel:+5519996153276">Telefone: (19) 99615-3276</a></li>
           <li><a href="mailto:techdimbrasil@gmail.com">techdimbrasil@gmail.com</a></li>
-          <li><a href="#contato">Campinas — SP, Brasil</a></li>
+          <li><a href="#contato">Campinas · SP, Brasil</a></li>
         </ul>
       </div>
     </div>
@@ -1905,7 +1792,7 @@
   <div class="modal-overlay" id="serviceModal" role="dialog" aria-modal="true" aria-hidden="true" inert>
     <div class="modal-card">
       <button class="modal-close-btn" id="closeModalBtn" aria-label="Fechar Modal">✕</button>
-      <span class="badge-tag" id="modalServiceTag">ESPECIFICAÇÃO TÉCNICA</span>
+      <p class="modal-subtitle" id="modalServiceTag">Especificação técnica</p>
       <h3 class="font-display" id="modalServiceTitle" style="font-size: 1.8rem; margin: 0.8rem 0; color: #fff;">
         Serviço
       </h3>
@@ -1926,10 +1813,10 @@
     </div>
   </div>
 
-  <!-- Site Interactive Scripts -->
-  <script src="site-config.js"></script>
-  <script src="tracking.js"></script>
-  <script src="scanner.js"></script>
-  <script src="script.js"></script>
+  <!-- Site Interactive Scripts (deferred for Core Web Vitals) -->
+  <script defer src="site-config.js"></script>
+  <script defer src="tracking.js"></script>
+  <script defer src="scanner.js"></script>
+  <script defer src="script.js"></script>
 </body>
 </html>

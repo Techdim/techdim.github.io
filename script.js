@@ -90,22 +90,17 @@ function initVideoPlayer() {
   if (!container) return;
 
   function setLogoMode() {
-    if (tabLogo) tabLogo.classList.add('active');
-    if (tabLocal) tabLocal.classList.remove('active');
-    if (tabYoutube) tabYoutube.classList.remove('active');
-    if (label) label.textContent = 'TECHDIM_OFFICIAL_CUBE_3D // CORE';
+    if (tabLogo) { tabLogo.classList.add('active'); tabLogo.setAttribute('aria-selected', 'true'); }
+    if (tabLocal) { tabLocal.classList.remove('active'); tabLocal.setAttribute('aria-selected', 'false'); }
+    if (tabYoutube) { tabYoutube.classList.remove('active'); tabYoutube.setAttribute('aria-selected', 'false'); }
+    if (label) label.textContent = 'Apresentação visual TECHDIM';
 
     container.innerHTML = `
       <div class="cube-showcase-container">
         <img src="assets/techdim-official-cube-logo.webp" width="800" height="800" alt="Logotipo Oficial TECHDIM INOVA 3D" class="cube-showcase-img" />
-        <div class="cube-hologram-glow"></div>
-        <div class="cube-status-pill">
-          <span class="live-pulse-dot"></span>
-          <span>LOGO OFICIAL // TECHDIM INOVA 2026</span>
-        </div>
         <button class="cube-play-overlay-btn" id="btnSwitchToVideo">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-          <span>Assistir Vídeo Animado</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <span>Assistir vídeo animado</span>
         </button>
       </div>
     `;
@@ -115,10 +110,10 @@ function initVideoPlayer() {
   }
 
   function setLocalVideoMode() {
-    if (tabLocal) tabLocal.classList.add('active');
-    if (tabLogo) tabLogo.classList.remove('active');
-    if (tabYoutube) tabYoutube.classList.remove('active');
-    if (label) label.textContent = 'TECHDIM_LOGO_VIDEO_3D // STREAM';
+    if (tabLocal) { tabLocal.classList.add('active'); tabLocal.setAttribute('aria-selected', 'true'); }
+    if (tabLogo) { tabLogo.classList.remove('active'); tabLogo.setAttribute('aria-selected', 'false'); }
+    if (tabYoutube) { tabYoutube.classList.remove('active'); tabYoutube.setAttribute('aria-selected', 'false'); }
+    if (label) label.textContent = 'Vídeo animado TECHDIM';
 
     container.innerHTML = `
       <video id="institutionalVideo" class="video-element" autoplay loop muted playsinline poster="assets/techdim-official-cube-logo.jpg">
@@ -166,10 +161,10 @@ function initVideoPlayer() {
   }
 
   function setYoutubeMode() {
-    if (tabYoutube) tabYoutube.classList.add('active');
-    if (tabLogo) tabLogo.classList.remove('active');
-    if (tabLocal) tabLocal.classList.remove('active');
-    if (label) label.textContent = 'YOUTUBE_CANAL_OFICIAL // STREAM';
+    if (tabYoutube) { tabYoutube.classList.add('active'); tabYoutube.setAttribute('aria-selected', 'true'); }
+    if (tabLogo) { tabLogo.classList.remove('active'); tabLogo.setAttribute('aria-selected', 'false'); }
+    if (tabLocal) { tabLocal.classList.remove('active'); tabLocal.setAttribute('aria-selected', 'false'); }
+    if (label) label.textContent = 'Canal oficial YouTube';
 
     container.innerHTML = `
       <iframe src="https://www.youtube.com/embed/VBeEkLy6ZoE?autoplay=1&mute=1&controls=1&rel=0" 
@@ -472,3 +467,14 @@ function initFloatingWhatsapp() {
   });
   zones.forEach(zone => observer.observe(zone));
 }
+
+/* ==========================================================================
+   Header Scroll Separation
+   ========================================================================== */
+(function initHeaderScroll() {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 16);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
