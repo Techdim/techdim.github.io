@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-05/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-04/</loc>

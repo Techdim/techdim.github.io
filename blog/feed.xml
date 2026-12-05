@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>Migração de servidor: leve sua infraestrutura para nuvem ou novo hardware sem parada</title>
+      <link>https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A transição de servidores legados para ambientes modernos exige planejamento para evitar a paralisação das operações corporativas.</description>
+    </item>
+    <item>
+      <title>Wi-Fi corporativo: 4 erros comuns de configuração que expõem sua rede</title>
+      <link>https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Usar a mesma senha de Wi-Fi para funcionários, visitantes e dispositivos IoT compromete toda a segurança da rede interna.</description>
+    </item>
+    <item>
+      <title>FALHAS CRÍTICAS: Servidores Veeam são alvos de exploração ativa por hackers</title>
+      <link>https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>O Centro Canadense de Segurança Cibernética alertou que vulnerabilidades no Veeam Service Provider Console estão sendo exploradas ativamente.</description>
+    </item>
+    <item>
+      <title>NOTÍCIAS: Mercado Livre nega vazamento de dados em meio a onda de ataques</title>
+      <link>https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>O Mercado Livre negou publicações em redes sociais que alegavam um vazamento massivo de dados de clientes e códigos CVV.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança para blindar sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sun, 15 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Redes lentas, quedas intermitentes de conexão e gargalos em servidores geram prejuízos diários e frustram equipes inteiras.</description>
-    </item>
-    <item>
-      <title>Wi-Fi Corporativo: 4 erros estruturais que expõem a rede da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-15/wi-fi-corporativo-4-erros-estruturais-que-expoem-a-rede/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-15/wi-fi-corporativo-4-erros-estruturais-que-expoem-a-rede/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Usar a mesma senha de Wi-Fi para funcionários, visitantes e dispositivos IoT fragiliza toda a operação e facilita o acesso não autorizado.</description>
-    </item>
-    <item>
-      <title>ATAQUE DE CIBERCRIMINOSOS: Credenciais roubadas expõem dados e instalam backdoors</title>
-      <link>https://techdim.github.io/blog/2026-11-15/ataque-de-cibercriminosos-credenciais-roubadas-expoem-dados/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-15/ataque-de-cibercriminosos-credenciais-roubadas-expoem-dados/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A Cursor confirmou uma violação de segurança que permitiu a distribuição de uma extensão maliciosa do Claude Code, após roubo de credenciais da Fireworks…</description>
-    </item>
-    <item>
-      <title>Concentração Tecnológica: Falha Microsoft expõe riscos para PMEs e serviços essenciais</title>
-      <link>https://techdim.github.io/blog/2026-11-15/concentracao-tecnologica-falha-microsoft-expoe-riscos/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-15/concentracao-tecnologica-falha-microsoft-expoe-riscos/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A pane global da Microsoft, que afetou serviços como Outlook e Teams em mais de 70 países, demonstrou a vulnerabilidade de infraestruturas centralizadas.</description>
-    </item>
-    <item>
-      <title>Migração de Servidor: Mude sua infraestrutura sem paralisar a operação da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-14/migracao-de-servidor-mude-sua-infraestrutura-sem-paralisar/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-14/migracao-de-servidor-mude-sua-infraestrutura-sem-paralisar/</guid>
-      <pubDate>Sat, 14 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Migrar servidores é um desafio crítico para PMEs, que frequentemente adiam a modernização por medo de interrupções e perda de produtividade.</description>
     </item>
   </channel>
 </rss>
