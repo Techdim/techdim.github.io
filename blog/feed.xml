@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA corporativa: o diagnóstico que revela falhas ocultas</title>
+      <link>https://techdim.github.io/blog/2026-12-06/infraestrutura-corporativa-o-diagnostico-que-revela-falhas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/infraestrutura-corporativa-o-diagnostico-que-revela-falhas/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos invisíveis de rede, permissões excessivas e pontos únicos de falha na sua infraestrutura atual.</description>
+    </item>
+    <item>
+      <title>OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança</title>
+      <link>https://techdim.github.io/blog/2026-12-06/offboarding-como-fechar-acessos-de-ex-colaboradores/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/offboarding-como-fechar-acessos-de-ex-colaboradores/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Desligamentos sem processo formal de offboarding deixam credenciais ativas, criando brechas para acessos indevidos e vazamentos de dados.</description>
+    </item>
+    <item>
+      <title>ALERTA FBI: Ataques cibernéticos impulsionados por IA exigem defesas automatizadas</title>
+      <link>https://techdim.github.io/blog/2026-12-06/alerta-fbi-ataques-ciberneticos-impulsionados-por-ia-exigem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/alerta-fbi-ataques-ciberneticos-impulsionados-por-ia-exigem/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>O FBI emitiu alerta sobre o uso de IA por cibercriminosos para automatizar ataques contra governos e empresas em todo o mundo.</description>
+    </item>
+    <item>
+      <title>Criptografia e IA: vulnerabilidades encontradas não são ameaça imediata</title>
+      <link>https://techdim.github.io/blog/2026-12-06/criptografia-e-ia-vulnerabilidades-encontradas-nao-sao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/criptografia-e-ia-vulnerabilidades-encontradas-nao-sao/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>OpenAI e Anthropic divulgaram nota conjunta informando que encontraram fraquezas na criptografia que protege a internet.</description>
+    </item>
     <item>
       <title>Migração de servidor: leve sua infraestrutura para nuvem ou novo hardware sem parada</title>
       <link>https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</link>
@@ -294,38 +326,6 @@
       <pubDate>Mon, 16 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Muitas PMEs enfrentam gargalos operacionais e tarefas repetitivas que consomem tempo e recursos, impactando a produtividade e o crescimento.</description>
-    </item>
-    <item>
-      <title>Rede Vulnerável: 3 sinais que sua PME não pode ignorar hoje</title>
-      <link>https://techdim.github.io/blog/2026-11-16/rede-vulneravel-3-sinais-que-sua-pme-nao-pode-ignorar-hoje/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-16/rede-vulneravel-3-sinais-que-sua-pme-nao-pode-ignorar-hoje/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Sua rede corporativa pode estar vulnerável sem que você perceba. Pequenos sinais diários podem indicar brechas de segurança.</description>
-    </item>
-    <item>
-      <title>Windows Server 2016: Fim do suporte em janeiro de 2027 exige ação imediata</title>
-      <link>https://techdim.github.io/blog/2026-11-16/windows-server-2016-fim-do-suporte-em-janeiro-de-2027-exige/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-16/windows-server-2016-fim-do-suporte-em-janeiro-de-2027-exige/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A Microsoft alertou novamente que o Windows Server 2016 deixará de receber atualizações de segurança em 13 de janeiro de 2027, marcando o fim do suporte…</description>
-    </item>
-    <item>
-      <title>Apagão Microsoft 365: Microsoft revela &#x27;tempestade perfeita&#x27; de falhas</title>
-      <link>https://techdim.github.io/blog/2026-11-16/apagao-microsoft-365-microsoft-revela-tempestade-perfeita/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-16/apagao-microsoft-365-microsoft-revela-tempestade-perfeita/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Microsoft identificou três problemas simultâneos: um defeito no código dos servidores, aumento de tráfego do Teams e redução de capacidade da…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: O perigo invisível do hardware obsoleto na sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-15/infraestrutura-o-perigo-invisivel-do-hardware-obsoleto/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-15/infraestrutura-o-perigo-invisivel-do-hardware-obsoleto/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Redes lentas, quedas intermitentes de conexão e gargalos em servidores geram prejuízos diários e frustram equipes inteiras.</description>
     </item>
   </channel>
 </rss>
