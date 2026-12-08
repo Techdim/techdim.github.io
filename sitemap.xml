@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-07/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-07/inteligencia-artificial-nvidia-openai-e-microsoft-criam/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-07/inteligencia-artificial-nvidia-openai-e-microsoft-criam/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-07/microsoft-alerta-zero-day-no-exchange-server-e-explorado/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-07/microsoft-alerta-zero-day-no-exchange-server-e-explorado/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-07/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-07/mfa-corporativo-por-que-senha-forte-ja-nao-basta/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-07/infraestrutura-o-diagnostico-preventivo-que-revela-falhas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-07/infraestrutura-o-diagnostico-preventivo-que-revela-falhas/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-06/</loc>

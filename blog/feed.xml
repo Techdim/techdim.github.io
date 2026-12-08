@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: O diagnóstico preventivo que revela falhas invisíveis na sua rede</title>
+      <link>https://techdim.github.io/blog/2026-12-07/infraestrutura-o-diagnostico-preventivo-que-revela-falhas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-07/infraestrutura-o-diagnostico-preventivo-que-revela-falhas/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos ocultos, falhas de configuração e pontos únicos de falha antes que causem paradas na operação.</description>
+    </item>
+    <item>
+      <title>MFA corporativo: por que senha forte já não basta para proteger sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-07/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-07/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>A autenticação multifatores (MFA) adiciona uma camada extra de verificação, tornando vazamentos de senha insuficientes para invasões.</description>
+    </item>
+    <item>
+      <title>MICROSOFT ALERTA: Zero-day no Exchange Server é explorado em ataques de XSS</title>
+      <link>https://techdim.github.io/blog/2026-12-07/microsoft-alerta-zero-day-no-exchange-server-e-explorado/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-07/microsoft-alerta-zero-day-no-exchange-server-e-explorado/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Microsoft divulgou mitigações para uma falha zero-day crítica de spoofing (CVE-2026-145693) no Exchange Server Subscription Edition (SE) explorada em…</description>
+    </item>
+    <item>
+      <title>INTELIGÊNCIA Artificial: Nvidia, OpenAI e Microsoft criam consórcio</title>
+      <link>https://techdim.github.io/blog/2026-12-07/inteligencia-artificial-nvidia-openai-e-microsoft-criam/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-07/inteligencia-artificial-nvidia-openai-e-microsoft-criam/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Nvidia, Microsoft, OpenAI e a startup Notion formaram um consórcio para ampliar a compatibilidade entre agentes de IA.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA corporativa: o diagnóstico que revela falhas ocultas</title>
       <link>https://techdim.github.io/blog/2026-12-06/infraestrutura-corporativa-o-diagnostico-que-revela-falhas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Tue, 17 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>O diagnóstico detalhado de infraestrutura e segurança identifica falhas invisíveis que comprometem a operação diária.</description>
-    </item>
-    <item>
-      <title>Auditoria de TI: 4 itens que o auditor da LGPD exige primeiro</title>
-      <link>https://techdim.github.io/blog/2026-11-17/auditoria-de-ti-4-itens-que-o-auditor-da-lgpd-exige-primeiro/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-17/auditoria-de-ti-4-itens-que-o-auditor-da-lgpd-exige-primeiro/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>O auditor da LGPD inicia a verificação exigindo o mapeamento do fluxo de dados pessoais que circulam na empresa.</description>
-    </item>
-    <item>
-      <title>Phishing Avançado: Kits roubam sessões Microsoft 365 e bypassam MFA</title>
-      <link>https://techdim.github.io/blog/2026-11-17/phishing-avancado-kits-roubam-sessoes-microsoft-365/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-17/phishing-avancado-kits-roubam-sessoes-microsoft-365/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Kits de phishing modernos agem como SaaS, oferecendo painéis de administração e suporte para roubar tokens de sessão do Microsoft 365, não apenas…</description>
-    </item>
-    <item>
-      <title>IA e Clima: Brasil, UIT e UNESCO lançam instituto para capacitar países em desenvolvimento</title>
-      <link>https://techdim.github.io/blog/2026-11-17/ia-e-clima-brasil-uit-e-unesco-lancam-instituto/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-17/ia-e-clima-brasil-uit-e-unesco-lancam-instituto/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>O Brasil, em parceria com Anatel, UIT e UNESCO, lançou o Instituto de IA para Mudanças Climáticas (AICI) na COP31, visando ampliar a aplicação de IA em…</description>
-    </item>
-    <item>
-      <title>AUTOMAÇÃO COM IA: Otimize processos e reduza custos na sua PME com inteligência artificial</title>
-      <link>https://techdim.github.io/blog/2026-11-16/automacao-com-ia-otimize-processos-e-reduza-custos-na-sua/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-16/automacao-com-ia-otimize-processos-e-reduza-custos-na-sua/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Muitas PMEs enfrentam gargalos operacionais e tarefas repetitivas que consomem tempo e recursos, impactando a produtividade e o crescimento.</description>
     </item>
   </channel>
 </rss>
