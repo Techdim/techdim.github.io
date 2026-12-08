@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>Migração de servidor: leve sua infraestrutura para novo hardware sem parada</title>
+      <link>https://techdim.github.io/blog/2026-12-08/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-08/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A migração de servidores costuma gerar temor de interrupção nas operações da PME.</description>
+    </item>
+    <item>
+      <title>LGPD na prática: 4 itens que o auditor pede primeiro na sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-08/lgpd-na-pratica-4-itens-que-o-auditor-pede-primeiro-na-sua/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-08/lgpd-na-pratica-4-itens-que-o-auditor-pede-primeiro-na-sua/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>O auditor fiscal da ANPD ou clientes corporativos solicitam primeiro o registro de operações de tratamento de dados pessoais.</description>
+    </item>
+    <item>
+      <title>PATCH TUESDAY: Microsoft corrige 1.541 falhas e zero-days em dezembro</title>
+      <link>https://techdim.github.io/blog/2026-12-08/patch-tuesday-microsoft-corrige-1-541-falhas-e-zero-days/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-08/patch-tuesday-microsoft-corrige-1-541-falhas-e-zero-days/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A atualização de segurança de dezembro de 2026 aborda um recorde de 1.541 vulnerabilidades, incluindo duas falhas zero-day exploradas ativamente.</description>
+    </item>
+    <item>
+      <title>INTELIGÊNCIA Artificial: OpenAI, Nvidia e Microsoft criam padrões para agentes</title>
+      <link>https://techdim.github.io/blog/2026-12-08/inteligencia-artificial-openai-nvidia-e-microsoft-criam/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-08/inteligencia-artificial-openai-nvidia-e-microsoft-criam/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>OpenAI, Nvidia, Microsoft e Notion anunciaram a iniciativa Interoperable Context para padronizar o compartilhamento de informações entre agentes de IA.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: O diagnóstico preventivo que revela falhas invisíveis na sua rede</title>
       <link>https://techdim.github.io/blog/2026-12-07/infraestrutura-o-diagnostico-preventivo-que-revela-falhas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Wed, 18 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Identifique gargalos de desempenho e falhas de segurança antes que causem paradas não planejadas na sua operação.</description>
-    </item>
-    <item>
-      <title>Firewall de PME: Seu equipamento está configurado ou apenas ligado na tomada?</title>
-      <link>https://techdim.github.io/blog/2026-11-18/firewall-de-pme-seu-equipamento-esta-configurado-ou-apenas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-18/firewall-de-pme-seu-equipamento-esta-configurado-ou-apenas/</guid>
-      <pubDate>Wed, 18 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Firewalls apenas conectados à tomada de fábrica mantêm senhas padrão e portas abertas para a internet.</description>
-    </item>
-    <item>
-      <title>Vulnerabilidade Java4Shell (CVE-2026-114938): RCE Pré-Autenticação em Apps Críticos</title>
-      <link>https://techdim.github.io/blog/2026-11-18/vulnerabilidade-java4shell-cve-2026-114938-rce-pre/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-18/vulnerabilidade-java4shell-cve-2026-114938-rce-pre/</guid>
-      <pubDate>Wed, 18 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A falha Java4Shell permite a execução remota de código (RCE) sem autenticação em aplicações como Jira, Jenkins e Keycloak, segundo a Calif.</description>
-    </item>
-    <item>
-      <title>CIBERSEGURANÇA: Ataques autônomos de IA já são realidade, alerta Google</title>
-      <link>https://techdim.github.io/blog/2026-11-18/ciberseguranca-ataques-autonomos-de-ia-ja-sao-realidade/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-18/ciberseguranca-ataques-autonomos-de-ia-ja-sao-realidade/</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>O Google Threat Intelligence Group (GTIG) identificou agentes de IA que automatizam a descoberta de vulnerabilidades e a criação de ataques sem…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico completo mapeia gargalos ocultos da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-17/infraestrutura-diagnostico-completo-mapeia-gargalos-ocultos/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-17/infraestrutura-diagnostico-completo-mapeia-gargalos-ocultos/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>O diagnóstico detalhado de infraestrutura e segurança identifica falhas invisíveis que comprometem a operação diária.</description>
     </item>
   </channel>
 </rss>

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-08/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-08/inteligencia-artificial-openai-nvidia-e-microsoft-criam/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-08/inteligencia-artificial-openai-nvidia-e-microsoft-criam/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-08/patch-tuesday-microsoft-corrige-1-541-falhas-e-zero-days/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-08/patch-tuesday-microsoft-corrige-1-541-falhas-e-zero-days/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-08/lgpd-na-pratica-4-itens-que-o-auditor-pede-primeiro-na-sua/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-08/lgpd-na-pratica-4-itens-que-o-auditor-pede-primeiro-na-sua/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-08/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-08/migracao-de-servidor-leve-sua-infraestrutura-para-novo/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-07/</loc>
