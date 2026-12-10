@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos em redes, servidores e pontos únicos de falha antes que causem interrupções.</description>
+    </item>
+    <item>
+      <title>BACKUP: Backup que nunca foi restaurado não é backup</title>
+      <link>https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Ter uma rotina de backup ativa não garante a recuperação dos dados se o arquivo corrompido ou inacessível.</description>
+    </item>
+    <item>
+      <title>FALHA CRÍTICA: Vulnerabilidade NemesIIS expõe servidores Microsoft a ataques</title>
+      <link>https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A falha NemesIIS (CVE-2026-142748), com gravidade 9.8, afeta servidores Microsoft IIS e ASP.NET, permitindo execução remota de código sem autenticação.</description>
+    </item>
+    <item>
+      <title>INTEL REVELA FALHA NO HYPER-THREADING: IMPACTO EM CPUS CORPORATIVAS</title>
+      <link>https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Intel reconheceu uma falha no funcionamento do Hyper-Threading em processadores Core de 12ª, 13ª e 14ª gerações, além de linhas mobile e para data…</description>
+    </item>
     <item>
       <title>Migração de servidor: leve sua infraestrutura para novo hardware sem parada</title>
       <link>https://techdim.github.io/blog/2026-12-08/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</link>
@@ -294,38 +326,6 @@
       <pubDate>Thu, 19 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>A substituição ou atualização de servidores centrais é indispensável para evitar gargalos operacionais e falhas de hardware em PMEs.</description>
-    </item>
-    <item>
-      <title>MFA corporativo: por que senha forte já não basta para proteger sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-19/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-19/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Senhas complexas caem facilmente frente a ataques modernos de phishing avançado e roubo de sessões.</description>
-    </item>
-    <item>
-      <title>CRITICAL VMware vCenter Flaw: CVE-2026-123890 bypasses authentication</title>
-      <link>https://techdim.github.io/blog/2026-11-19/critical-vmware-vcenter-flaw-cve-2026-123890-bypasses/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-19/critical-vmware-vcenter-flaw-cve-2026-123890-bypasses/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Uma falha crítica de bypass de autenticação no VMware vCenter (CVE-2026-123890), com pontuação CVSS de 9.8, afeta o VMware Directory Service.</description>
-    </item>
-    <item>
-      <title>IA e Cibersegurança: Inteligência Artificial ajudou a descobrir falha crítica no Java</title>
-      <link>https://techdim.github.io/blog/2026-11-19/ia-e-ciberseguranca-inteligencia-artificial-ajudou/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-19/ia-e-ciberseguranca-inteligencia-artificial-ajudou/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Uma startup de cibersegurança utilizou ferramentas de IA, incluindo GPT-6 Cyber e agente Codex, para identificar uma vulnerabilidade crítica no Java…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de TI mapeia falhas ocultas em servidores e redes</title>
-      <link>https://techdim.github.io/blog/2026-11-18/infraestrutura-diagnostico-de-ti-mapeia-falhas-ocultas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-18/infraestrutura-diagnostico-de-ti-mapeia-falhas-ocultas/</guid>
-      <pubDate>Wed, 18 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Identifique gargalos de desempenho e falhas de segurança antes que causem paradas não planejadas na sua operação.</description>
     </item>
   </channel>
 </rss>

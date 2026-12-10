@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-09/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-08/</loc>
