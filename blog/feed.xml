@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>DIAGNÓSTICO de TI: descubra falhas invisíveis antes que parem sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Infraestruturas corporativas acumulam gargalos silenciosos, permissões sobrando e pontos únicos de falha invisíveis no dia a dia.</description>
+    </item>
+    <item>
+      <title>WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede</title>
+      <link>https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Redes sem fio empresariais frequentemente operam com falhas básicas de segmentação e criptografia que facilitam invasões.</description>
+    </item>
+    <item>
+      <title>ALERTA FORTINET: Falha crítica em gerenciadores sob exploração ativa</title>
+      <link>https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Fortinet revelou exploração ativa da falha CVE-2026-147577 no FortiManager e FortiAnalyzer.</description>
+    </item>
+    <item>
+      <title>NOTÍCIAS: Falha em empresa financeira bloqueia planos de aposentadoria</title>
+      <link>https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Principal Financial Group desligou plataformas digitais após identificar atividade suspeita em sua infraestrutura em 2 de dezembro.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Fri, 20 Nov 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Muitas PMEs enfrentam a frustração de um suporte de TI reativo, que só age quando o problema já está impactando a operação, gerando custos e perdas.</description>
-    </item>
-    <item>
-      <title>BACKUP: Teste sua restauração ou seu backup pode ser inútil</title>
-      <link>https://techdim.github.io/blog/2026-11-20/backup-teste-sua-restauracao-ou-seu-backup-pode-ser-inutil/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-20/backup-teste-sua-restauracao-ou-seu-backup-pode-ser-inutil/</guid>
-      <pubDate>Fri, 20 Nov 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Apenas ter cópias de segurança não garante a recuperação de dados em caso de falha; o teste de restauração é crucial para validar a eficácia do backup.</description>
-    </item>
-    <item>
-      <title>KVM Flaw: Vulnerabilidade permite acesso à memória do host em servidores AMD</title>
-      <link>https://techdim.github.io/blog/2026-11-20/kvm-flaw-vulnerabilidade-permite-acesso-a-memoria-do-host/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-20/kvm-flaw-vulnerabilidade-permite-acesso-a-memoria-do-host/</guid>
-      <pubDate>Fri, 20 Nov 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A falha CVE-2026-99312 no KVM do Linux permite que VMs convidadas acessem até 127 GB da memória do host em servidores com processadores AMD e…</description>
-    </item>
-    <item>
-      <title>VAZAMENTO: Dados de clientes Visa, Mastercard e JPMorgan expostos via terceiros</title>
-      <link>https://techdim.github.io/blog/2026-11-20/vazamento-dados-de-clientes-visa-mastercard-e-jpmorgan/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-20/vazamento-dados-de-clientes-visa-mastercard-e-jpmorgan/</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>O grupo de extorsão digital n0n reivindicou o vazamento de dados de clientes de Visa, Mastercard e JPMorgan, obtidos via fornecedores terceirizados.</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Migração de servidor sem parar a empresa</title>
-      <link>https://techdim.github.io/blog/2026-11-19/infraestrutura-migracao-de-servidor-sem-parar-a-empresa/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-19/infraestrutura-migracao-de-servidor-sem-parar-a-empresa/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>A substituição ou atualização de servidores centrais é indispensável para evitar gargalos operacionais e falhas de hardware em PMEs.</description>
     </item>
   </channel>
 </rss>

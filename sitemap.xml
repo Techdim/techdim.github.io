@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-11/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-09/</loc>
