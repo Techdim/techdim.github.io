@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-12/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-12/servidores-windows-falha-nemesiis-mantem-acessos-apos-patch/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-12/servidores-windows-falha-nemesiis-mantem-acessos-apos-patch/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-12/alerta-f5-falhas-criticas-em-big-ip-apm-sob-exploracao-ativa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-12/alerta-f5-falhas-criticas-em-big-ip-apm-sob-exploracao-ativa/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-12/shadow-it-como-identificar-e-controlar-softwares-nao/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-12/shadow-it-como-identificar-e-controlar-softwares-nao/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-12/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-12/migracao-de-servidor-leve-sua-infraestrutura-para-novo/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-11/</loc>
