@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>HARDENING DE SERVIDORES: Blindagem essencial para estações corporativas</title>
+      <link>https://techdim.github.io/blog/2026-12-13/hardening-de-servidores-blindagem-essencial-para-estacoes/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/hardening-de-servidores-blindagem-essencial-para-estacoes/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Servidores e estações sem hardening adequado mantêm portas e serviços desnecessários abertos, facilitando o acesso de invasores.</description>
+    </item>
+    <item>
+      <title>MFA corporativo: por que senha forte já não basta para proteger sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-13/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>A autenticação multifator (MFA) adiciona camadas extras de verificação para barrar acessos mesmo se a senha for comprometida.</description>
+    </item>
+    <item>
+      <title>INTELIGÊNCIA Artificial: Framework ARTEX é usado para caçar chaves em servidores</title>
+      <link>https://techdim.github.io/blog/2026-12-13/inteligencia-artificial-framework-artex-e-usado-para-cacar/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/inteligencia-artificial-framework-artex-e-usado-para-cacar/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Atacantes usaram a IA ARTEX para buscar credenciais e chaves ASP.NET em servidores comprometidos.</description>
+    </item>
+    <item>
+      <title>MICROSOFT ALERTA: Presidente aponta que times de TI estão sobrecarregados diante de nova onda</title>
+      <link>https://techdim.github.io/blog/2026-12-13/microsoft-alerta-presidente-aponta-que-times-de-ti-estao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/microsoft-alerta-presidente-aponta-que-times-de-ti-estao/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Segundo o presidente da Microsoft, Brad Smith, hackers têm usado inteligência artificial para potencializar ataques cibernéticos em todo o planeta.</description>
+    </item>
     <item>
       <title>Migração de servidor: leve sua infraestrutura para novo hardware sem parada</title>
       <link>https://techdim.github.io/blog/2026-12-12/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</link>
@@ -294,38 +326,6 @@
       <pubDate>Wed, 02 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>A migração de servidores legados para ambientes modernos exige planejamento arquitetural para evitar gargalos operacionais.</description>
-    </item>
-    <item>
-      <title>SHADOW IT: O risco invisível que PMEs precisam controlar urgentemente</title>
-      <link>https://techdim.github.io/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-02/shadow-it-o-risco-invisivel-que-pmes-precisam-controlar/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Ferramentas de nuvem e inteligência artificial contratadas por funcionários sem o aval da TI expõem dados corporativos confidenciais.</description>
-    </item>
-    <item>
-      <title>SEGURANÇA: Ataques assistidos por IA aceleram invasões corporativas</title>
-      <link>https://techdim.github.io/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-02/seguranca-ataques-assistidos-por-ia-aceleram-invasoes/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Ataque rápido a um provedor comprometeu servidores em 13 minutos usando IA.</description>
-    </item>
-    <item>
-      <title>Ataque cibernético à Estapar expõe dados de cartões e documentos de clientes em base legada</title>
-      <link>https://techdim.github.io/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-02/ataque-cibernetico-a-estapar-expoe-dados-de-cartoes/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Ataque cibernético contra a Estapar comprometeu uma base de dados legada do antigo aplicativo Vaga Inteligente contendo cartões de pagamento, nomes e…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
-      <link>https://techdim.github.io/blog/2026-11-21/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-11-21/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</guid>
-      <pubDate>Sat, 21 Nov 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>O diagnóstico de infraestrutura e segurança da TECHDIM mapeia gargalos invisíveis, lentidões crônicas e falhas de arquitetura na sua rede.</description>
     </item>
   </channel>
 </rss>
