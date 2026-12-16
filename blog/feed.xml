@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>DIAGNÓSTICO de TI: descubra falhas ocultas que comprometem a operação da sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-16/diagnostico-de-ti-descubra-falhas-ocultas-que-comprometem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-16/diagnostico-de-ti-descubra-falhas-ocultas-que-comprometem/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>O diagnóstico de infraestrutura e segurança mapeia pontos únicos de falha, gargalos de rede e brechas invisíveis na sua PME.</description>
+    </item>
+    <item>
+      <title>FIREWALL CORPORATIVO: Seu equipamento está configurado ou só ligado?</title>
+      <link>https://techdim.github.io/blog/2026-12-16/firewall-corporativo-seu-equipamento-esta-configurado-ou-so/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-16/firewall-corporativo-seu-equipamento-esta-configurado-ou-so/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Firewalls de fábrica ou mal configurados deixam portas abertas para invasões silenciosas na rede da PME.</description>
+    </item>
+    <item>
+      <title>EXTENSÕES MALiciosas no Firefox visam credenciais corporativas do Banco do Brasil</title>
+      <link>https://techdim.github.io/blog/2026-12-16/extensoes-maliciosas-no-firefox-visam-credenciais/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-16/extensoes-maliciosas-no-firefox-visam-credenciais/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Pesquisadores descobriram 19 extensões maliciosas no Firefox projetadas para roubar credenciais bancárias de clientes corporativos do Banco do Brasil.</description>
+    </item>
+    <item>
+      <title>NVIDIA lança IA focada em decisões automatizadas sem uso de textos</title>
+      <link>https://techdim.github.io/blog/2026-12-16/nvidia-lanca-ia-focada-em-decisoes-automatizadas-sem-uso/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-16/nvidia-lanca-ia-focada-em-decisoes-automatizadas-sem-uso/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A NVIDIA lançou o Nemotron 3.5 Decision, modelo com 8,5 bilhões de parâmetros focado em escolhas estruturadas e automação de tarefas.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Migração de servidor sem parada para sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-15/infraestrutura-migracao-de-servidor-sem-parada-para-sua-pme/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sat, 05 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>O Mercado Livre negou publicações em redes sociais que alegavam um vazamento massivo de dados de clientes e códigos CVV.</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança para blindar sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</guid>
-      <pubDate>Fri, 04 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Identificamos gargalos ocultos e vulnerabilidades em redes, servidores e rotinas de TI da sua empresa.</description>
-    </item>
-    <item>
-      <title>MFA corporativo: por que apenas senhas fortes não protegem mais sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/mfa-corporativo-por-que-apenas-senhas-fortes-nao-protegem/</guid>
-      <pubDate>Fri, 04 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Senhas complexas caem diante de ataques modernos de phishing e roubo de sessão.</description>
-    </item>
-    <item>
-      <title>VEEAM: Falhas críticas de backup são exploradas ativamente por hackers</title>
-      <link>https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-04/veeam-falhas-criticas-de-backup-sao-exploradas-ativamente/</guid>
-      <pubDate>Fri, 04 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>O Centro Canadense de Segurança Cibernética alertou sobre a exploração ativa de duas falhas críticas no Veeam Service Provider Console (CVE-2026-58072 e…</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-03/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-03/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</guid>
-      <pubDate>Thu, 03 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Identificamos gargalos invisíveis na arquitetura de rede e servidores que comprometem a produtividade diária da sua empresa.</description>
     </item>
   </channel>
 </rss>
