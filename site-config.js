@@ -27,7 +27,7 @@ window.TECHDIM_CONFIG = {
   ga4: { id: 'G-VEF3PZHXEM' },
 
   // Meta (Facebook/Instagram) Pixel: ID numérico do pixel
-  metaPixel: { id: '' },
+  metaPixel: { id: '4647861565489906' },
 
   // Loja (loja.html): link do produto na plataforma de venda e, se quiser, o preço exibido.
   // Sem link, o botão vira "Pedir orçamento" no WhatsApp com a mensagem pronta.
