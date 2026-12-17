@@ -51,7 +51,11 @@ window.TECHDIM_CONFIG = {
     'midia-usb-debian-13':       { link: '', preco: '', imagem: '' },
     'hardening-servidor-debian': { link: '', preco: '' },
     'ia-local-on-premise':       { link: '', preco: '' },
-    'backup-seguro-3-2-1':       { link: '', preco: '' },
-    'adequacao-lgpd-essencial':  { link: '', preco: '' }
+    'backup-seguro-3-2-1':          { link: '', preco: '' },
+    'adequacao-lgpd-essencial':     { link: '', preco: '' },
+    'agentes-ia-antigravity':       { link: '', preco: '' },
+    'software-paineis-sob-medida':  { link: '', preco: '' },
+    'automacao-marketing-redes-ia': { link: '', preco: '' },
+    'whatsapp-crm-ia-comercial':    { link: '', preco: '' }
   }
 };
