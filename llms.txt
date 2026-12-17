@@ -72,6 +72,10 @@ Serviços:
 8. [IA Local On-Premise](https://techdim.github.io/loja.html#ia-local-on-premise): modelo de linguagem dentro da empresa, com RAG e controle de acesso.
 9. [Backup Seguro 3-2-1](https://techdim.github.io/loja.html#backup-seguro-3-2-1): backup criptografado e imutável contra ransomware, com teste de restauração.
 10. [Adequação LGPD Essencial](https://techdim.github.io/loja.html#adequacao-lgpd-essencial): mapeamento de dados, política de privacidade e plano de resposta a incidentes.
+11. [Agentes de IA Sob Medida (Antigravity)](https://techdim.github.io/loja.html#agentes-ia-antigravity): agentes autônomos conectados ao ERP, CRM, e-mail e planilhas da empresa com controle de acesso e LGPD.
+12. [Software e Painéis Sob Medida com IA](https://techdim.github.io/loja.html#software-paineis-sob-medida): sistemas internos, portais de clientes e dashboards desenvolvidos em semanas com engenharia agêntica Antigravity.
+13. [Automação de Marketing e Redes Sociais com IA](https://techdim.github.io/loja.html#automacao-marketing-redes-ia): pipeline automatizado de pauta, artes, blog SEO e publicação diária no LinkedIn, Facebook e Instagram.
+14. [Integração de WhatsApp, CRM e IA Comercial](https://techdim.github.io/loja.html#whatsapp-crm-ia-comercial): qualificação automática de leads 24h no WhatsApp, follow-up inteligente e integração com CRM.
 
 Trocas e devoluções: 7 dias para desistir com reembolso integral, frete de devolução por conta da TECHDIM e garantia legal do CDC. Detalhes: https://techdim.github.io/trocas-e-devolucoes.html
 
