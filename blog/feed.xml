@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas invisíveis antes que parem sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-17/infraestrutura-diagnostico-de-ti-revela-falhas-invisiveis/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/infraestrutura-diagnostico-de-ti-revela-falhas-invisiveis/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>O diagnóstico de infraestrutura da TECHDIM mapeia gargalos, falhas de rede e pontos únicos de falha na sua operação.</description>
+    </item>
+    <item>
+      <title>OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança</title>
+      <link>https://techdim.github.io/blog/2026-12-17/offboarding-como-fechar-acessos-de-ex-colaboradores/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/offboarding-como-fechar-acessos-de-ex-colaboradores/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>O offboarding estruturado garante a revogação imediata de credenciais de ex-colaboradores.</description>
+    </item>
+    <item>
+      <title>SAP NETWEAVER: Falha crítica de autenticação em SAML é explorada ativamente em ataques</title>
+      <link>https://techdim.github.io/blog/2026-12-17/sap-netweaver-falha-critica-de-autenticacao-em-saml/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/sap-netweaver-falha-critica-de-autenticacao-em-saml/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Invasores exploram a falha crítica CVE-2026-120017 no SAP NetWeaver, permitindo acesso remoto com privilégios máximos ao burlar assinaturas…</description>
+    </item>
+    <item>
+      <title>INTELIGÊNCIA Artificial: ChatGPT ganha controle do computador com riscos</title>
+      <link>https://techdim.github.io/blog/2026-12-17/inteligencia-artificial-chatgpt-ganha-controle-do-computador/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/inteligencia-artificial-chatgpt-ganha-controle-do-computador/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A nova interface Skydive da OpenAI permite que o ChatGPT controle o computador por voz ou texto, abrindo programas e executando tarefas.</description>
+    </item>
     <item>
       <title>DIAGNÓSTICO de TI: descubra falhas ocultas que comprometem a operação da sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-16/diagnostico-de-ti-descubra-falhas-ocultas-que-comprometem/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sun, 06 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>OpenAI e Anthropic divulgaram nota conjunta informando que encontraram fraquezas na criptografia que protege a internet.</description>
-    </item>
-    <item>
-      <title>Migração de servidor: leve sua infraestrutura para nuvem ou novo hardware sem parada</title>
-      <link>https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/migracao-de-servidor-leve-sua-infraestrutura-para-nuvem/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>A transição de servidores legados para ambientes modernos exige planejamento para evitar a paralisação das operações corporativas.</description>
-    </item>
-    <item>
-      <title>Wi-Fi corporativo: 4 erros comuns de configuração que expõem sua rede</title>
-      <link>https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/wi-fi-corporativo-4-erros-comuns-de-configuracao-que-expoem/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Usar a mesma senha de Wi-Fi para funcionários, visitantes e dispositivos IoT compromete toda a segurança da rede interna.</description>
-    </item>
-    <item>
-      <title>FALHAS CRÍTICAS: Servidores Veeam são alvos de exploração ativa por hackers</title>
-      <link>https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/falhas-criticas-servidores-veeam-sao-alvos-de-exploracao/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>O Centro Canadense de Segurança Cibernética alertou que vulnerabilidades no Veeam Service Provider Console estão sendo exploradas ativamente.</description>
-    </item>
-    <item>
-      <title>NOTÍCIAS: Mercado Livre nega vazamento de dados em meio a onda de ataques</title>
-      <link>https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-05/noticias-mercado-livre-nega-vazamento-de-dados-em-meio/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>O Mercado Livre negou publicações em redes sociais que alegavam um vazamento massivo de dados de clientes e códigos CVV.</description>
     </item>
   </channel>
 </rss>
