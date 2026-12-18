@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>BACKUP gerenciado: garanta a recuperação real dos dados da sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-18/backup-gerenciado-garanta-a-recuperacao-real-dos-dados/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/backup-gerenciado-garanta-a-recuperacao-real-dos-dados/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Ter cópias automáticas não garante restauração; processos sem testes frequentes escondem falhas críticas de recuperação.</description>
+    </item>
+    <item>
+      <title>IPSec VPN: Como conectar filiais e home office com segurança corporativa</title>
+      <link>https://techdim.github.io/blog/2026-12-18/ipsec-vpn-como-conectar-filiais-e-home-office-com-seguranca/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/ipsec-vpn-como-conectar-filiais-e-home-office-com-seguranca/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Aprenda a estruturar conexões criptografadas de ponta a ponta entre matriz, filiais e equipes remotas usando túneis IPSec.</description>
+    </item>
+    <item>
+      <title>BARRACUDA ESG: Vulnerabilidade zero-day permite injeção de comandos com privilégios root</title>
+      <link>https://techdim.github.io/blog/2026-12-18/barracuda-esg-vulnerabilidade-zero-day-permite-injecao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/barracuda-esg-vulnerabilidade-zero-day-permite-injecao/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A falha CVE-2026-151754 permite que agentes de ameaças executem comandos arbitrários no gateway de e-mail sem autenticação prévia.</description>
+    </item>
+    <item>
+      <title>INTELIGÊNCIA Artificial: Impacto real na rotina difere das promessas do mercado</title>
+      <link>https://techdim.github.io/blog/2026-12-18/inteligencia-artificial-impacto-real-na-rotina-difere/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/inteligencia-artificial-impacto-real-na-rotina-difere/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Pesquisa aponta que a IA gerou impactos imediatos em hábitos, consumo e rotina de trabalho.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas invisíveis antes que parem sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-17/infraestrutura-diagnostico-de-ti-revela-falhas-invisiveis/</link>
@@ -294,38 +326,6 @@
       <pubDate>Mon, 07 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>Nvidia, Microsoft, OpenAI e a startup Notion formaram um consórcio para ampliar a compatibilidade entre agentes de IA.</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA corporativa: o diagnóstico que revela falhas ocultas</title>
-      <link>https://techdim.github.io/blog/2026-12-06/infraestrutura-corporativa-o-diagnostico-que-revela-falhas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/infraestrutura-corporativa-o-diagnostico-que-revela-falhas/</guid>
-      <pubDate>Sun, 06 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Identificamos gargalos invisíveis de rede, permissões excessivas e pontos únicos de falha na sua infraestrutura atual.</description>
-    </item>
-    <item>
-      <title>OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança</title>
-      <link>https://techdim.github.io/blog/2026-12-06/offboarding-como-fechar-acessos-de-ex-colaboradores/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/offboarding-como-fechar-acessos-de-ex-colaboradores/</guid>
-      <pubDate>Sun, 06 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Desligamentos sem processo formal de offboarding deixam credenciais ativas, criando brechas para acessos indevidos e vazamentos de dados.</description>
-    </item>
-    <item>
-      <title>ALERTA FBI: Ataques cibernéticos impulsionados por IA exigem defesas automatizadas</title>
-      <link>https://techdim.github.io/blog/2026-12-06/alerta-fbi-ataques-ciberneticos-impulsionados-por-ia-exigem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/alerta-fbi-ataques-ciberneticos-impulsionados-por-ia-exigem/</guid>
-      <pubDate>Sun, 06 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>O FBI emitiu alerta sobre o uso de IA por cibercriminosos para automatizar ataques contra governos e empresas em todo o mundo.</description>
-    </item>
-    <item>
-      <title>Criptografia e IA: vulnerabilidades encontradas não são ameaça imediata</title>
-      <link>https://techdim.github.io/blog/2026-12-06/criptografia-e-ia-vulnerabilidades-encontradas-nao-sao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-06/criptografia-e-ia-vulnerabilidades-encontradas-nao-sao/</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>OpenAI e Anthropic divulgaram nota conjunta informando que encontraram fraquezas na criptografia que protege a internet.</description>
     </item>
   </channel>
 </rss>
