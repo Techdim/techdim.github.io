@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>SUPORTE DE TI: Como a gestão técnica contínua evita paradas na sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>O suporte de TI estruturado vai muito além do atendimento reativo a chamados de computadores travados.</description>
+    </item>
+    <item>
+      <title>ATUALIZAÇÃO DE SOFTWARE: Como gerenciar patches sem interromper a operação da PME</title>
+      <link>https://techdim.github.io/blog/2026-12-21/atualizacao-de-software-como-gerenciar-patches/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-21/atualizacao-de-software-como-gerenciar-patches/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Adiar patches do sistema operacional e de aplicações críticas é a principal porta de entrada para invasores explorarem brechas já catalogadas e conhecidas.</description>
+    </item>
+    <item>
+      <title>IVANTI SUSPENDE CLOUD ITSM: Credenciais roubadas expõem Microsoft 365</title>
+      <link>https://techdim.github.io/blog/2026-12-21/ivanti-suspende-cloud-itsm-credenciais-roubadas-expoem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-21/ivanti-suspende-cloud-itsm-credenciais-roubadas-expoem/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Ivanti suspendeu o serviço Cloud ITSM após invasores acessarem um banco de dados com credenciais de integrações compartilhadas por clientes.</description>
+    </item>
+    <item>
+      <title>PL DA IA: Câmara adia votação para 2027 após forte pressão de empresas</title>
+      <link>https://techdim.github.io/blog/2026-12-21/pl-da-ia-camara-adia-votacao-para-2027-apos-forte-pressao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-21/pl-da-ia-camara-adia-votacao-para-2027-apos-forte-pressao/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Câmara dos Deputados adiou para 2027 a votação do PL 2339/2023, que regulamenta o uso de inteligência artificial no Brasil.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Migração de servidor sem parada para sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-20/infraestrutura-migracao-de-servidor-sem-parada-para-sua-pme/</link>
@@ -294,38 +326,6 @@
       <pubDate>Fri, 11 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>A Principal Financial Group desligou plataformas digitais após identificar atividade suspeita em sua infraestrutura em 2 de dezembro.</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas ocultas que travam sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/infraestrutura-diagnostico-de-ti-revela-falhas-ocultas/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Identificamos gargalos em redes, servidores e pontos únicos de falha antes que causem interrupções.</description>
-    </item>
-    <item>
-      <title>BACKUP: Backup que nunca foi restaurado não é backup</title>
-      <link>https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/backup-backup-que-nunca-foi-restaurado-nao-e-backup/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Ter uma rotina de backup ativa não garante a recuperação dos dados se o arquivo corrompido ou inacessível.</description>
-    </item>
-    <item>
-      <title>FALHA CRÍTICA: Vulnerabilidade NemesIIS expõe servidores Microsoft a ataques</title>
-      <link>https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/falha-critica-vulnerabilidade-nemesiis-expoe-servidores/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A falha NemesIIS (CVE-2026-142748), com gravidade 9.8, afeta servidores Microsoft IIS e ASP.NET, permitindo execução remota de código sem autenticação.</description>
-    </item>
-    <item>
-      <title>INTEL REVELA FALHA NO HYPER-THREADING: IMPACTO EM CPUS CORPORATIVAS</title>
-      <link>https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-09/intel-revela-falha-no-hyper-threading-impacto-em-cpus/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A Intel reconheceu uma falha no funcionamento do Hyper-Threading em processadores Core de 12ª, 13ª e 14ª gerações, além de linhas mobile e para data…</description>
     </item>
   </channel>
 </rss>

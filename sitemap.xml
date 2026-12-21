@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-21/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-21/pl-da-ia-camara-adia-votacao-para-2027-apos-forte-pressao/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-21/pl-da-ia-camara-adia-votacao-para-2027-apos-forte-pressao/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-21/ivanti-suspende-cloud-itsm-credenciais-roubadas-expoem/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-21/ivanti-suspende-cloud-itsm-credenciais-roubadas-expoem/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-21/atualizacao-de-software-como-gerenciar-patches/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-21/atualizacao-de-software-como-gerenciar-patches/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-20/</loc>
