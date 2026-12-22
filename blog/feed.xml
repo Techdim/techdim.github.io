@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>HARDENING: Blindagem avançada de servidores protege contra intrusões</title>
+      <link>https://techdim.github.io/blog/2026-12-22/hardening-blindagem-avancada-de-servidores-protege-contra/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/hardening-blindagem-avancada-de-servidores-protege-contra/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Servidores expostos e mal configurados são o principal vetor para invasões e paralisações em pequenas e médias empresas.</description>
+    </item>
+    <item>
+      <title>MFA corporativo: entenda por que a senha forte já não é suficiente</title>
+      <link>https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Senhas complexas caem facilmente frente a ataques de phishing avançados e roubo de credenciais em massa.</description>
+    </item>
+    <item>
+      <title>Ataques com IA: Ivanti suspende nuvem ITSM após invasão automatizada</title>
+      <link>https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Ivanti suspendeu seus ambientes de nuvem ITSM após ataques cibernéticos impulsionados por inteligência artificial.</description>
+    </item>
+    <item>
+      <title>OpenAI flexibiliza restrições para cibersegurança com novo modelo GPT-6.2 Cyber</title>
+      <link>https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A OpenAI lançou o GPT-6.2 Cyber no programa Daybreak Red, relaxando restrições que limitavam o uso de modelos por profissionais de defesa.</description>
+    </item>
     <item>
       <title>SUPORTE DE TI: Como a gestão técnica contínua evita paradas na sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>A vulnerabilidade crítica NemesIIS (CVE-2026-142748), pontuação 9,8, afeta o Microsoft IIS ASP.NET e é explorada em larga escala.</description>
-    </item>
-    <item>
-      <title>DIAGNÓSTICO de TI: descubra falhas invisíveis antes que parem sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/diagnostico-de-ti-descubra-falhas-invisiveis-antes-que-parem/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Infraestruturas corporativas acumulam gargalos silenciosos, permissões sobrando e pontos únicos de falha invisíveis no dia a dia.</description>
-    </item>
-    <item>
-      <title>WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede</title>
-      <link>https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Redes sem fio empresariais frequentemente operam com falhas básicas de segmentação e criptografia que facilitam invasões.</description>
-    </item>
-    <item>
-      <title>ALERTA FORTINET: Falha crítica em gerenciadores sob exploração ativa</title>
-      <link>https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/alerta-fortinet-falha-critica-em-gerenciadores-sob/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A Fortinet revelou exploração ativa da falha CVE-2026-147577 no FortiManager e FortiAnalyzer.</description>
-    </item>
-    <item>
-      <title>NOTÍCIAS: Falha em empresa financeira bloqueia planos de aposentadoria</title>
-      <link>https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-11/noticias-falha-em-empresa-financeira-bloqueia-planos/</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A Principal Financial Group desligou plataformas digitais após identificar atividade suspeita em sua infraestrutura em 2 de dezembro.</description>
     </item>
   </channel>
 </rss>

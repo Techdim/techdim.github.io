@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-11/</loc>
@@ -39,6 +39,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-22/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2026-12-22/hardening-blindagem-avancada-de-servidores-protege-contra/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2026-12-22/hardening-blindagem-avancada-de-servidores-protege-contra/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-21/</loc>
