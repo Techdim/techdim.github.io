@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança revela falhas invisíveis</title>
+      <link>https://techdim.github.io/blog/2026-12-23/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-23/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>O diagnóstico de infraestrutura e segurança mapeia pontos cegos em redes, servidores e acessos corporativos antes de incidentes.</description>
+    </item>
+    <item>
+      <title>3 sinais de que sua rede corporativa pode estar vulnerável</title>
+      <link>https://techdim.github.io/blog/2026-12-23/3-sinais-de-que-sua-rede-corporativa-pode-estar-vulneravel/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-23/3-sinais-de-que-sua-rede-corporativa-pode-estar-vulneravel/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Identifique indícios silenciosos de que a infraestrutura de rede da sua PME está exposta a acessos não autorizados.</description>
+    </item>
+    <item>
+      <title>INFRAESTRUTURA DE REDE: Relatório aponta ataques automatizados por IA</title>
+      <link>https://techdim.github.io/blog/2026-12-23/infraestrutura-de-rede-relatorio-aponta-ataques/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-23/infraestrutura-de-rede-relatorio-aponta-ataques/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>O relatório InfraTrust da Eclypsium destaca ataques cibernéticos em massa direcionados a appliances de rede de grandes fabricantes.</description>
+    </item>
+    <item>
+      <title>CLOUDFLARE reporta salto de 3.000% em chamadas de resposta a ciberataques com avanço da IA</title>
+      <link>https://techdim.github.io/blog/2026-12-23/cloudflare-reporta-salto-de-3-000-em-chamadas-de-resposta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-23/cloudflare-reporta-salto-de-3-000-em-chamadas-de-resposta/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Cloudflare registrou um aumento de 3.000% nas chamadas para sua equipe de resposta a incidentes desde 1 de dezembro, impulsionado por ataques…</description>
+    </item>
     <item>
       <title>HARDENING: Blindagem avançada de servidores protege contra intrusões</title>
       <link>https://techdim.github.io/blog/2026-12-22/hardening-blindagem-avancada-de-servidores-protege-contra/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>Segundo o presidente da Microsoft, Brad Smith, hackers têm usado inteligência artificial para potencializar ataques cibernéticos em todo o planeta.</description>
-    </item>
-    <item>
-      <title>Migração de servidor: leve sua infraestrutura para novo hardware sem parada</title>
-      <link>https://techdim.github.io/blog/2026-12-12/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-12/migracao-de-servidor-leve-sua-infraestrutura-para-novo/</guid>
-      <pubDate>Sat, 12 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>A substituição de servidores legados sem planejamento pode paralisar as operações críticas da sua pequena ou média empresa.</description>
-    </item>
-    <item>
-      <title>SHADOW IT: Como identificar e controlar softwares não autorizados na sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-12/shadow-it-como-identificar-e-controlar-softwares-nao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-12/shadow-it-como-identificar-e-controlar-softwares-nao/</guid>
-      <pubDate>Sat, 12 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>O Shadow IT ocorre quando funcionários usam aplicativos, nuvens e serviços não homologados pelo setor de TI.</description>
-    </item>
-    <item>
-      <title>ALERTA F5: Falhas críticas em BIG-IP APM sob exploração ativa</title>
-      <link>https://techdim.github.io/blog/2026-12-12/alerta-f5-falhas-criticas-em-big-ip-apm-sob-exploracao-ativa/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-12/alerta-f5-falhas-criticas-em-big-ip-apm-sob-exploracao-ativa/</guid>
-      <pubDate>Sat, 12 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A F5 Networks emitiu alertas urgentes sobre vulnerabilidades ativas em BIG-IP APM (CVE-2026-145717) e em produtos de IA.</description>
-    </item>
-    <item>
-      <title>SERVIDORES WINDOWS: Falha NemesIIS mantém acessos após patch</title>
-      <link>https://techdim.github.io/blog/2026-12-12/servidores-windows-falha-nemesiis-mantem-acessos-apos-patch/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-12/servidores-windows-falha-nemesiis-mantem-acessos-apos-patch/</guid>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A vulnerabilidade crítica NemesIIS (CVE-2026-142748), pontuação 9,8, afeta o Microsoft IIS ASP.NET e é explorada em larga escala.</description>
     </item>
   </channel>
 </rss>
