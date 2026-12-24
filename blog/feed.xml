@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>Migração de servidor: leve sua infraestrutura sem parar a operação</title>
+      <link>https://techdim.github.io/blog/2026-12-24/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-24/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A migração de servidores para ambientes modernos costuma gerar medo de interrupções e prejuízos operacionais na PME.</description>
+    </item>
+    <item>
+      <title>Firewall corporativo: descubra se o seu equipamento está configurado ou só ligado</title>
+      <link>https://techdim.github.io/blog/2026-12-24/firewall-corporativo-descubra-se-o-seu-equipamento-esta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-24/firewall-corporativo-descubra-se-o-seu-equipamento-esta/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Ter um firewall na borda da rede não garante proteção se as regras padrão de fábrica não forem alteradas.</description>
+    </item>
+    <item>
+      <title>MICROSOFT ALERTA: Nova falha crítica no protocolo SMB sem correção oficial</title>
+      <link>https://techdim.github.io/blog/2026-12-24/microsoft-alerta-nova-falha-critica-no-protocolo-smb/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-24/microsoft-alerta-nova-falha-critica-no-protocolo-smb/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A Microsoft emitiu alerta sobre uma vulnerabilidade de alta severidade (CVE-2026-126983) no protocolo SMB 3.1.1 que afeta ambientes Windows.</description>
+    </item>
+    <item>
+      <title>IA OFENSIVA: Cloudflare registra salto de 3.000% em chamadas de resposta a ataques</title>
+      <link>https://techdim.github.io/blog/2026-12-24/ia-ofensiva-cloudflare-registra-salto-de-3-000-em-chamadas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-24/ia-ofensiva-cloudflare-registra-salto-de-3-000-em-chamadas/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Cloudflare registrou um aumento de 3.000% nas chamadas para sua equipe de resposta a incidentes (REACT) desde o início de dezembro.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico de infraestrutura e segurança revela falhas invisíveis</title>
       <link>https://techdim.github.io/blog/2026-12-23/infraestrutura-diagnostico-de-infraestrutura-e-seguranca/</link>
@@ -294,38 +326,6 @@
       <pubDate>Tue, 15 Dec 2026 06:00:00 -0300</pubDate>
       <category>Notícia de tecnologia</category>
       <description>A nova versão 8.0 LTS do Zabbix introduz monitoramento de desempenho de aplicações (APM) com suporte ao OpenTelemetry.</description>
-    </item>
-    <item>
-      <title>HARDENING DE SERVIDORES: Blindagem essencial para estações corporativas</title>
-      <link>https://techdim.github.io/blog/2026-12-13/hardening-de-servidores-blindagem-essencial-para-estacoes/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/hardening-de-servidores-blindagem-essencial-para-estacoes/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Servidores e estações sem hardening adequado mantêm portas e serviços desnecessários abertos, facilitando o acesso de invasores.</description>
-    </item>
-    <item>
-      <title>MFA corporativo: por que senha forte já não basta para proteger sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-13/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/mfa-corporativo-por-que-senha-forte-ja-nao-basta/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>A autenticação multifator (MFA) adiciona camadas extras de verificação para barrar acessos mesmo se a senha for comprometida.</description>
-    </item>
-    <item>
-      <title>INTELIGÊNCIA Artificial: Framework ARTEX é usado para caçar chaves em servidores</title>
-      <link>https://techdim.github.io/blog/2026-12-13/inteligencia-artificial-framework-artex-e-usado-para-cacar/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/inteligencia-artificial-framework-artex-e-usado-para-cacar/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Atacantes usaram a IA ARTEX para buscar credenciais e chaves ASP.NET em servidores comprometidos.</description>
-    </item>
-    <item>
-      <title>MICROSOFT ALERTA: Presidente aponta que times de TI estão sobrecarregados diante de nova onda</title>
-      <link>https://techdim.github.io/blog/2026-12-13/microsoft-alerta-presidente-aponta-que-times-de-ti-estao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-13/microsoft-alerta-presidente-aponta-que-times-de-ti-estao/</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Segundo o presidente da Microsoft, Brad Smith, hackers têm usado inteligência artificial para potencializar ataques cibernéticos em todo o planeta.</description>
     </item>
   </channel>
 </rss>
