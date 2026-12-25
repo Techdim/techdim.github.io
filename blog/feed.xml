@@ -6,7 +6,31 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA: Migração de servidor sem parada para sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-25/infraestrutura-migracao-de-servidor-sem-parada-para-sua-pme/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-25/infraestrutura-migracao-de-servidor-sem-parada-para-sua-pme/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A migração de servidores legados para novos ambientes sem interromper a operação exige planejamento estruturado e execução técnica rigorosa.</description>
+    </item>
+    <item>
+      <title>OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança</title>
+      <link>https://techdim.github.io/blog/2026-12-25/offboarding-como-fechar-acessos-de-ex-colaboradores/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-25/offboarding-como-fechar-acessos-de-ex-colaboradores/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>O offboarding estruturado garante que o desligamento de colaboradores revogue imediatamente todos os acessos ativos a sistemas corporativos.</description>
+    </item>
+    <item>
+      <title>PAPERCUT ALERTA: Falhas zero-day sofrem ataques automatizados por IA</title>
+      <link>https://techdim.github.io/blog/2026-12-25/papercut-alerta-falhas-zero-day-sofrem-ataques-automatizados/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-25/papercut-alerta-falhas-zero-day-sofrem-ataques-automatizados/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>A PaperCut emitiu um alerta sobre exploração ativa de múltiplas falhas zero-day em servidores NG/MF conectados à internet por meio de ataques em várias…</description>
+    </item>
     <item>
       <title>Migração de servidor: leve sua infraestrutura sem parar a operação</title>
       <link>https://techdim.github.io/blog/2026-12-24/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</link>
@@ -302,30 +326,6 @@
       <pubDate>Tue, 15 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>A troca de hardware ou transição para novos servidores costuma gerar pânico por causa do risco de interrupção nas operações.</description>
-    </item>
-    <item>
-      <title>Quanto custa uma hora de sistema parado na sua PME?</title>
-      <link>https://techdim.github.io/blog/2026-12-15/quanto-custa-uma-hora-de-sistema-parado-na-sua-pme/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-15/quanto-custa-uma-hora-de-sistema-parado-na-sua-pme/</guid>
-      <pubDate>Tue, 15 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>A interrupção não planejada de sistemas paralisa operações, bloqueia faturamento e afeta a confiança de clientes.</description>
-    </item>
-    <item>
-      <title>Ransomware Akira: Operação internacional desmantela grupo com mais de 300 servidores</title>
-      <link>https://techdim.github.io/blog/2026-12-15/ransomware-akira-operacao-internacional-desmantela-grupo/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-15/ransomware-akira-operacao-internacional-desmantela-grupo/</guid>
-      <pubDate>Tue, 15 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Operação policial internacional Dystopia desmantelou a infraestrutura do grupo de ransomware Akira, responsável por centenas de ataques globais.</description>
-    </item>
-    <item>
-      <title>ZABBIX 8.0 LTS: Nova versão traz APM, agentes de IA e unificação de TI e OT</title>
-      <link>https://techdim.github.io/blog/2026-12-15/zabbix-8-0-lts-nova-versao-traz-apm-agentes-de-ia/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-15/zabbix-8-0-lts-nova-versao-traz-apm-agentes-de-ia/</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A nova versão 8.0 LTS do Zabbix introduz monitoramento de desempenho de aplicações (APM) com suporte ao OpenTelemetry.</description>
     </item>
   </channel>
 </rss>
