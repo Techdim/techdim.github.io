@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA TECHDIM: Diagnóstico de TI revela falhas invisíveis na sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-27/infraestrutura-techdim-diagnostico-de-ti-revela-falhas/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-27/infraestrutura-techdim-diagnostico-de-ti-revela-falhas/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Equipamentos antigos e falta de segmentação na rede geram gargalos e vulnerabilidades silenciosas nas empresas.</description>
+    </item>
+    <item>
+      <title>Firewall corporativo: descubra se o seu equipamento está configurado ou só ligado</title>
+      <link>https://techdim.github.io/blog/2026-12-27/firewall-corporativo-descubra-se-o-seu-equipamento-esta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-27/firewall-corporativo-descubra-se-o-seu-equipamento-esta/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Equipamentos de borda muitas vezes saem da caixa operando com regras genéricas e portas abertas que facilitam invasões.</description>
+    </item>
+    <item>
+      <title>ATAQUES COM IA: Como o framework ARTEX acelera invasões em empresas</title>
+      <link>https://techdim.github.io/blog/2026-12-27/ataques-com-ia-como-o-framework-artex-acelera-invasoes/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-27/ataques-com-ia-como-o-framework-artex-acelera-invasoes/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>O Orlando Health sofreu uma indisponibilidade após um ataque cibernético impulsionado por IA usando o framework ARTEX.</description>
+    </item>
+    <item>
+      <title>Ataques cibernéticos globais no Natal expõem riscos em fornecedores e IA</title>
+      <link>https://techdim.github.io/blog/2026-12-27/ataques-ciberneticos-globais-no-natal-expoem-riscos/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-27/ataques-ciberneticos-globais-no-natal-expoem-riscos/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Seis países registraram ataques cibernéticos em sequência entre 25 e 27 de dezembro, afetando dados e operações financeiras.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA: Diagnóstico revela falhas invisíveis antes de paradas</title>
       <link>https://techdim.github.io/blog/2026-12-26/infraestrutura-diagnostico-revela-falhas-invisiveis-antes/</link>
@@ -294,38 +326,6 @@
       <pubDate>Thu, 17 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>O diagnóstico de infraestrutura da TECHDIM mapeia gargalos, falhas de rede e pontos únicos de falha na sua operação.</description>
-    </item>
-    <item>
-      <title>OFFBOARDING: Como fechar acessos de ex-colaboradores com segurança</title>
-      <link>https://techdim.github.io/blog/2026-12-17/offboarding-como-fechar-acessos-de-ex-colaboradores/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/offboarding-como-fechar-acessos-de-ex-colaboradores/</guid>
-      <pubDate>Thu, 17 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>O offboarding estruturado garante a revogação imediata de credenciais de ex-colaboradores.</description>
-    </item>
-    <item>
-      <title>SAP NETWEAVER: Falha crítica de autenticação em SAML é explorada ativamente em ataques</title>
-      <link>https://techdim.github.io/blog/2026-12-17/sap-netweaver-falha-critica-de-autenticacao-em-saml/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/sap-netweaver-falha-critica-de-autenticacao-em-saml/</guid>
-      <pubDate>Thu, 17 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>Invasores exploram a falha crítica CVE-2026-120017 no SAP NetWeaver, permitindo acesso remoto com privilégios máximos ao burlar assinaturas…</description>
-    </item>
-    <item>
-      <title>INTELIGÊNCIA Artificial: ChatGPT ganha controle do computador com riscos</title>
-      <link>https://techdim.github.io/blog/2026-12-17/inteligencia-artificial-chatgpt-ganha-controle-do-computador/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/inteligencia-artificial-chatgpt-ganha-controle-do-computador/</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A nova interface Skydive da OpenAI permite que o ChatGPT controle o computador por voz ou texto, abrindo programas e executando tarefas.</description>
-    </item>
-    <item>
-      <title>DIAGNÓSTICO de TI: descubra falhas ocultas que comprometem a operação da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-16/diagnostico-de-ti-descubra-falhas-ocultas-que-comprometem/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-16/diagnostico-de-ti-descubra-falhas-ocultas-que-comprometem/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>O diagnóstico de infraestrutura e segurança mapeia pontos únicos de falha, gargalos de rede e brechas invisíveis na sua PME.</description>
     </item>
   </channel>
 </rss>
