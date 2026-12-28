@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA TECHDIM: Diagnóstico de infraestrutura revela falhas invisíveis</title>
+      <link>https://techdim.github.io/blog/2026-12-28/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-28/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identifique gargalos e vulnerabilidades em redes, servidores e políticas de segurança antes que causem paradas operacionais na sua PME.</description>
+    </item>
+    <item>
+      <title>WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede PME</title>
+      <link>https://techdim.github.io/blog/2026-12-28/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-28/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Redes Wi-Fi mal configuradas em PMEs facilitam o acesso de intrusos ao ambiente corporativo interno.</description>
+    </item>
+    <item>
+      <title>HALOPSA ALERTA: Zero-day sem autenticação sofre ataques ativos</title>
+      <link>https://techdim.github.io/blog/2026-12-28/halopsa-alerta-zero-day-sem-autenticacao-sofre-ataques/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-28/halopsa-alerta-zero-day-sem-autenticacao-sofre-ataques/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Hackers exploram ativamente uma falha zero-day crítica em servidores auto-hospedados da plataforma HaloPSA após a publicação do código de exploração.</description>
+    </item>
+    <item>
+      <title>IA CORPORATIVA: Ex-pesquisadores denunciam pressão por segurança em modelos</title>
+      <link>https://techdim.github.io/blog/2026-12-28/ia-corporativa-ex-pesquisadores-denunciam-pressao/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-28/ia-corporativa-ex-pesquisadores-denunciam-pressao/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Ações movidas por procuradores dos EUA revelam depoimentos sobre suposta flexibilização de procedimentos de segurança na OpenAI e Anthropic para acelerar…</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA TECHDIM: Diagnóstico de TI revela falhas invisíveis na sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-27/infraestrutura-techdim-diagnostico-de-ti-revela-falhas/</link>
@@ -294,38 +326,6 @@
       <pubDate>Fri, 18 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Ter cópias automáticas não garante restauração; processos sem testes frequentes escondem falhas críticas de recuperação.</description>
-    </item>
-    <item>
-      <title>IPSec VPN: Como conectar filiais e home office com segurança corporativa</title>
-      <link>https://techdim.github.io/blog/2026-12-18/ipsec-vpn-como-conectar-filiais-e-home-office-com-seguranca/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/ipsec-vpn-como-conectar-filiais-e-home-office-com-seguranca/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Aprenda a estruturar conexões criptografadas de ponta a ponta entre matriz, filiais e equipes remotas usando túneis IPSec.</description>
-    </item>
-    <item>
-      <title>BARRACUDA ESG: Vulnerabilidade zero-day permite injeção de comandos com privilégios root</title>
-      <link>https://techdim.github.io/blog/2026-12-18/barracuda-esg-vulnerabilidade-zero-day-permite-injecao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/barracuda-esg-vulnerabilidade-zero-day-permite-injecao/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A falha CVE-2026-151754 permite que agentes de ameaças executem comandos arbitrários no gateway de e-mail sem autenticação prévia.</description>
-    </item>
-    <item>
-      <title>INTELIGÊNCIA Artificial: Impacto real na rotina difere das promessas do mercado</title>
-      <link>https://techdim.github.io/blog/2026-12-18/inteligencia-artificial-impacto-real-na-rotina-difere/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/inteligencia-artificial-impacto-real-na-rotina-difere/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Pesquisa aponta que a IA gerou impactos imediatos em hábitos, consumo e rotina de trabalho.</description>
-    </item>
-    <item>
-      <title>INFRAESTRUTURA: Diagnóstico de TI revela falhas invisíveis antes que parem sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-17/infraestrutura-diagnostico-de-ti-revela-falhas-invisiveis/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-17/infraestrutura-diagnostico-de-ti-revela-falhas-invisiveis/</guid>
-      <pubDate>Thu, 17 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>O diagnóstico de infraestrutura da TECHDIM mapeia gargalos, falhas de rede e pontos únicos de falha na sua operação.</description>
     </item>
   </channel>
 </rss>
