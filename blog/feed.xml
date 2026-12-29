@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>Backup gerenciado: a única garantia real contra perda de dados na sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-29/backup-gerenciado-a-unica-garantia-real-contra-perda/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-29/backup-gerenciado-a-unica-garantia-real-contra-perda/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Ter rotinas de cópia configuradas não substitui a validação técnica da restauração periódica.</description>
+    </item>
+    <item>
+      <title>Shadow IT: o risco invisível que ameaça a segurança dos dados da sua PME</title>
+      <link>https://techdim.github.io/blog/2026-12-29/shadow-it-o-risco-invisivel-que-ameaca-a-seguranca-dos-dados/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-29/shadow-it-o-risco-invisivel-que-ameaca-a-seguranca-dos-dados/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Uso de aplicativos e nuvens não homologados pelos funcionários cria pontos cegos de segurança e vaza dados corporativos.</description>
+    </item>
+    <item>
+      <title>HALOPSA ALERTA: Zero-day sem autenticação sofre ataques ativos</title>
+      <link>https://techdim.github.io/blog/2026-12-29/halopsa-alerta-zero-day-sem-autenticacao-sofre-ataques/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-29/halopsa-alerta-zero-day-sem-autenticacao-sofre-ataques/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Hackers exploram ativamente falha zero-day em servidores self-hosted do HaloPSA, exigindo ação imediata.</description>
+    </item>
+    <item>
+      <title>GOOGLE: Hackers roubam código de modelos de IA em ambiente de testes</title>
+      <link>https://techdim.github.io/blog/2026-12-29/google-hackers-roubam-codigo-de-modelos-de-ia-em-ambiente/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-29/google-hackers-roubam-codigo-de-modelos-de-ia-em-ambiente/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Hackers roubaram cópias do código de dois modelos de IA da família Gemini durante um ataque cibernético no Natal.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA TECHDIM: Diagnóstico de infraestrutura revela falhas invisíveis</title>
       <link>https://techdim.github.io/blog/2026-12-28/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sat, 19 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Equipamentos antigos e redes mal segmentadas acumulam gargalos que travam a operação diária da sua empresa.</description>
-    </item>
-    <item>
-      <title>Auditoria interna: 4 itens que o auditor da LGPD exige primeiro na PME</title>
-      <link>https://techdim.github.io/blog/2026-12-19/auditoria-interna-4-itens-que-o-auditor-da-lgpd-exige/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-19/auditoria-interna-4-itens-que-o-auditor-da-lgpd-exige/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>O auditor da LGPD inicia a fiscalização cobrando o mapeamento de dados pessoais, evidenciando o ciclo de vida da informação na empresa.</description>
-    </item>
-    <item>
-      <title>BARRACUDA ESG: Nova vulnerabilidade zero-day exige aplicação urgente de patch</title>
-      <link>https://techdim.github.io/blog/2026-12-19/barracuda-esg-nova-vulnerabilidade-zero-day-exige-aplicacao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-19/barracuda-esg-nova-vulnerabilidade-zero-day-exige-aplicacao/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A Barracuda corrigiu uma falha crítica de injeção de comandos no Email Security Gateway, rastreada como CVE-2026-151754.</description>
-    </item>
-    <item>
-      <title>NUVEM: Afiliada de TV recupera 50TB após fornecedor falir e perder acesso</title>
-      <link>https://techdim.github.io/blog/2026-12-19/nuvem-afiliada-de-tv-recupera-50tb-apos-fornecedor-falir/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-19/nuvem-afiliada-de-tv-recupera-50tb-apos-fornecedor-falir/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A Nine PBS recuperou 50TB de arquivos históricos após um longo processo judicial contra seu antigo provedor de nuvem, que encerrou as atividades.</description>
-    </item>
-    <item>
-      <title>BACKUP gerenciado: garanta a recuperação real dos dados da sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-18/backup-gerenciado-garanta-a-recuperacao-real-dos-dados/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-18/backup-gerenciado-garanta-a-recuperacao-real-dos-dados/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Ter cópias automáticas não garante restauração; processos sem testes frequentes escondem falhas críticas de recuperação.</description>
     </item>
   </channel>
 </rss>
