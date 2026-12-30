@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>INFRAESTRUTURA TECHDIM: Diagnóstico de infraestrutura revela falhas invisíveis</title>
+      <link>https://techdim.github.io/blog/2026-12-30/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-30/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>Identificamos gargalos silenciosos de rede e vulnerabilidades de segurança antes que causem paradas operacionais na sua PME.</description>
+    </item>
+    <item>
+      <title>Backup que nunca foi restaurado não é garantia de recuperação na PME</title>
+      <link>https://techdim.github.io/blog/2026-12-30/backup-que-nunca-foi-restaurado-nao-e-garantia/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-30/backup-que-nunca-foi-restaurado-nao-e-garantia/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>Ter uma rotina de cópias de segurança configurada não basta se o processo de recuperação nunca foi testado na prática.</description>
+    </item>
+    <item>
+      <title>CITRIX NETSCALER: Falha crítica sofre exploração em massa automatizada</title>
+      <link>https://techdim.github.io/blog/2026-12-30/citrix-netscaler-falha-critica-sofre-exploracao-em-massa/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-30/citrix-netscaler-falha-critica-sofre-exploracao-em-massa/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Campanha em massa escaneou milhares de endpoints Citrix NetScaler explorando falha de contorno de autenticação CVE-2026-19490.</description>
+    </item>
+    <item>
+      <title>HARDENING DE ENDPOINTS: Asus recomenda aposentar notebooks antigos por falha</title>
+      <link>https://techdim.github.io/blog/2026-12-30/hardening-de-endpoints-asus-recomenda-aposentar-notebooks/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-30/hardening-de-endpoints-asus-recomenda-aposentar-notebooks/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>A Asus identificou uma falha de segurança (CVE-2026-137719) no driver do touchpad Asus Smart Gesture, que chegou ao fim do ciclo de suporte e não…</description>
+    </item>
     <item>
       <title>Backup gerenciado: a única garantia real contra perda de dados na sua PME</title>
       <link>https://techdim.github.io/blog/2026-12-29/backup-gerenciado-a-unica-garantia-real-contra-perda/</link>
@@ -294,38 +326,6 @@
       <pubDate>Sun, 20 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>A migração de servidores para novo hardware pode ser realizada sem interrupção nas operações da sua PME.</description>
-    </item>
-    <item>
-      <title>WI-FI CORPORATIVO: 4 erros de configuração que expõem sua rede</title>
-      <link>https://techdim.github.io/blog/2026-12-20/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-20/wi-fi-corporativo-4-erros-de-configuracao-que-expoem-sua/</guid>
-      <pubDate>Sun, 20 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Redes sem fio corporativas exigem segmentação e políticas rigorosas para evitar o acesso indevido a dados sensíveis da PME.</description>
-    </item>
-    <item>
-      <title>CISA alerta para falhas no Acronis Backup exploradas ativamente</title>
-      <link>https://techdim.github.io/blog/2026-12-20/cisa-alerta-para-falhas-no-acronis-backup-exploradas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-20/cisa-alerta-para-falhas-no-acronis-backup-exploradas/</guid>
-      <pubDate>Sun, 20 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A CISA adicionou duas falhas críticas do Acronis Backup para cPanel e WHM ao catálogo de vulnerabilidades conhecidas exploradas.</description>
-    </item>
-    <item>
-      <title>NUVEM CORPORATIVA: Lições da perda de 50TB de dados</title>
-      <link>https://techdim.github.io/blog/2026-12-20/nuvem-corporativa-licoes-da-perda-de-50tb-de-dados/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-20/nuvem-corporativa-licoes-da-perda-de-50tb-de-dados/</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>Uma afiliada de TV recuperou 50TB de arquivos após seu provedor de nuvem falir e interromper as operações.</description>
-    </item>
-    <item>
-      <title>DIAGNÓSTICO de infraestrutura identifica falhas invisíveis na sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-19/diagnostico-de-infraestrutura-identifica-falhas-invisiveis/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-19/diagnostico-de-infraestrutura-identifica-falhas-invisiveis/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>Equipamentos antigos e redes mal segmentadas acumulam gargalos que travam a operação diária da sua empresa.</description>
     </item>
   </channel>
 </rss>
