@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://techdim.github.io/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://techdim.github.io/privacidade.html</loc>
@@ -29,6 +29,10 @@
     <lastmod>2026-10-10</lastmod>
   </url>
   <url>
+    <loc>https://techdim.github.io/blog/arquivo/2027-01/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-12/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
@@ -39,6 +43,30 @@
   <url>
     <loc>https://techdim.github.io/blog/arquivo/2026-10/</loc>
     <lastmod>2026-10-31</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2027-01-01/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2027-01-01/openai-bug-no-codex-envia-codigos-privados-mesmo-com-coleta/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2027-01-01/openai-bug-no-codex-envia-codigos-privados-mesmo-com-coleta/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2027-01-01/ciberseguranca-incidentes-em-zapier-datadog-e-zoho-expoem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2027-01-01/ciberseguranca-incidentes-em-zapier-datadog-e-zoho-expoem/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2027-01-01/phishing-moderno-como-treinar-sua-pme-para-reconhecer-golpes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2027-01-01/phishing-moderno-como-treinar-sua-pme-para-reconhecer-golpes/capa.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://techdim.github.io/blog/2027-01-01/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://techdim.github.io/blog/2027-01-01/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/capa.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://techdim.github.io/blog/2026-12-31/</loc>

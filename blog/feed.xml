@@ -6,7 +6,39 @@
     <atom:link href="https://techdim.github.io/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Radar diário de tecnologia, segurança e IA para empresas.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:03:00 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:03:00 -0300</lastBuildDate>
+    <item>
+      <title>Migração de servidor: leve sua infraestrutura sem parar a operação</title>
+      <link>https://techdim.github.io/blog/2027-01-01/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2027-01-01/migracao-de-servidor-leve-sua-infraestrutura-sem-parar/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:03:00 -0300</pubDate>
+      <category>Serviço TECHDIM</category>
+      <description>A migração de servidores sem planejamento adequado costuma resultar em horas de inatividade e perda de produtividade na PME.</description>
+    </item>
+    <item>
+      <title>Phishing moderno: como treinar sua PME para reconhecer golpes atuais</title>
+      <link>https://techdim.github.io/blog/2027-01-01/phishing-moderno-como-treinar-sua-pme-para-reconhecer-golpes/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2027-01-01/phishing-moderno-como-treinar-sua-pme-para-reconhecer-golpes/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:02:00 -0300</pubDate>
+      <category>Dica prática</category>
+      <description>O phishing atual abandonou os textos truncados e erros grosseiros, utilizando contextos corporativos reais para enganar equipes.</description>
+    </item>
+    <item>
+      <title>CIBERSEGURANÇA: Incidentes em Zapier, Datadog e Zoho expõem falhas em cadeia</title>
+      <link>https://techdim.github.io/blog/2027-01-01/ciberseguranca-incidentes-em-zapier-datadog-e-zoho-expoem/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2027-01-01/ciberseguranca-incidentes-em-zapier-datadog-e-zoho-expoem/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:01:00 -0300</pubDate>
+      <category>Alerta de segurança</category>
+      <description>Plataformas como Zapier, Datadog e Zoho sofreram incidentes de segurança recentes envolvendo credenciais e dados de clientes.</description>
+    </item>
+    <item>
+      <title>OpenAI: Bug no Codex envia códigos privados mesmo com coleta desativada</title>
+      <link>https://techdim.github.io/blog/2027-01-01/openai-bug-no-codex-envia-codigos-privados-mesmo-com-coleta/</link>
+      <guid isPermaLink="true">https://techdim.github.io/blog/2027-01-01/openai-bug-no-codex-envia-codigos-privados-mesmo-com-coleta/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 -0300</pubDate>
+      <category>Notícia de tecnologia</category>
+      <description>Uma falha no aplicativo de desktop do Codex permitiu o envio de códigos locais para a OpenAI mesmo com a coleta desativada.</description>
+    </item>
     <item>
       <title>INFRAESTRUTURA TECHDIM: Diagnóstico de infraestrutura revela falhas invisíveis</title>
       <link>https://techdim.github.io/blog/2026-12-31/infraestrutura-techdim-diagnostico-de-infraestrutura-revela/</link>
@@ -294,38 +326,6 @@
       <pubDate>Tue, 22 Dec 2026 06:03:00 -0300</pubDate>
       <category>Serviço TECHDIM</category>
       <description>Servidores expostos e mal configurados são o principal vetor para invasões e paralisações em pequenas e médias empresas.</description>
-    </item>
-    <item>
-      <title>MFA corporativo: entenda por que a senha forte já não é suficiente</title>
-      <link>https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/mfa-corporativo-entenda-por-que-a-senha-forte-ja-nao/</guid>
-      <pubDate>Tue, 22 Dec 2026 06:02:00 -0300</pubDate>
-      <category>Dica prática</category>
-      <description>Senhas complexas caem facilmente frente a ataques de phishing avançados e roubo de credenciais em massa.</description>
-    </item>
-    <item>
-      <title>Ataques com IA: Ivanti suspende nuvem ITSM após invasão automatizada</title>
-      <link>https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/ataques-com-ia-ivanti-suspende-nuvem-itsm-apos-invasao/</guid>
-      <pubDate>Tue, 22 Dec 2026 06:01:00 -0300</pubDate>
-      <category>Alerta de segurança</category>
-      <description>A Ivanti suspendeu seus ambientes de nuvem ITSM após ataques cibernéticos impulsionados por inteligência artificial.</description>
-    </item>
-    <item>
-      <title>OpenAI flexibiliza restrições para cibersegurança com novo modelo GPT-6.2 Cyber</title>
-      <link>https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-22/openai-flexibiliza-restricoes-para-ciberseguranca-com-novo/</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 -0300</pubDate>
-      <category>Notícia de tecnologia</category>
-      <description>A OpenAI lançou o GPT-6.2 Cyber no programa Daybreak Red, relaxando restrições que limitavam o uso de modelos por profissionais de defesa.</description>
-    </item>
-    <item>
-      <title>SUPORTE DE TI: Como a gestão técnica contínua evita paradas na sua PME</title>
-      <link>https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</link>
-      <guid isPermaLink="true">https://techdim.github.io/blog/2026-12-21/suporte-de-ti-como-a-gestao-tecnica-continua-evita-paradas/</guid>
-      <pubDate>Mon, 21 Dec 2026 06:03:00 -0300</pubDate>
-      <category>Serviço TECHDIM</category>
-      <description>O suporte de TI estruturado vai muito além do atendimento reativo a chamados de computadores travados.</description>
     </item>
   </channel>
 </rss>
